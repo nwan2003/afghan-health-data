@@ -6,7 +6,7 @@ from conftest import FakeResponse, make_client
 
 BASE = "https://ghoapi.test/api"
 
-# Rows shaped like the real WHO API answer (copied from the structure you saw for MH_12 / SDGSUICIDE)
+
 RAW_ROWS = [
     {"Id": 1, "IndicatorCode": "MH_12", "SpatialDim": "AFG", "TimeDim": 2000, "Dim1": "SEX_BTSX",
      "Dim2": None, "Value": "6.4 [3.1-12.9]", "NumericValue": 6.4, "Low": 3.1, "High": 12.9},
@@ -67,8 +67,8 @@ def test_fetch_stops_if_the_server_ignores_paging(tmp_path):
     rows = [{"Id": i, "TimeDim": 2000 + i} for i in range(3)]
     client, session = make_client([("ghoapi.test/api/X", {"value": rows})], tmp_path)
     raw = who.fetch_indicator("X", client, page_size=3, base_url=BASE)
-    assert len(raw) == 3                         # the repeated page brought nothing new
-    assert len(session.calls) == 2               # so it stopped instead of looping forever
+    assert len(raw) == 3                         
+    assert len(session.calls) == 2               
 
 
 def test_fetch_falls_back_when_the_server_rejects_paging(tmp_path):

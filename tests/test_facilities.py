@@ -20,7 +20,7 @@ def zipped(name, content):
     return buf.getvalue()
 
 
-# Features with the same column names as the real HDX file (id, name_en, name_fa, adm1_name, ...)
+
 FEATURES = [
     point(61, 31, id="node/1", name_en="Herat Hospital", amenity="hospital", adm1_name="Hirat"),
     point(62, 32, id="node/2", name="کلینیک صحی", name_fa="کلینیک صحی", amenity="clinic", operator_type="private"),
@@ -37,7 +37,7 @@ def raw_frame():
     return facilities.features_to_frame(FEATURES)
 
 
-# ---- reading the file ---------------------------------------------------------
+# reading the file
 def test_features_without_a_location_are_skipped():
     assert len(raw_frame()) == len(FEATURES) - 1
 
@@ -64,7 +64,7 @@ def test_a_zip_without_geojson_is_an_error():
         facilities.read_geojson(zipped("notes.txt", b"hello"))
 
 
-# ---- cleaning -------------------------------------------------------------------
+# cleaning
 def test_cleaning_removes_and_counts_bad_rows():
     out = clean_facilities(raw_frame())
     assert out.attrs["dropped"] == {"no_coordinates": 0, "outside_bbox": 1, "duplicates": 1}
@@ -122,7 +122,7 @@ def test_cleaning_nothing_gives_an_empty_table():
     assert clean_facilities(pd.DataFrame()).empty
 
 
-# ---- finding and downloading the file ---------------------------------------------
+# finding an download file
 PACKAGE = {"success": True, "result": {
     "license_title": "Open Database License (ODC-ODbL)",
     "resources": [
@@ -161,7 +161,7 @@ def test_unknown_dataset_is_a_download_error(tmp_path):
         facilities.fetch_facilities(client, api_url="https://hdx.test/api/action")
 
 
-# ---- boundaries -------------------------------------------------------------------
+#vboundaries
 SQUARE = {"type": "FeatureCollection", "features": [{"type": "Feature", "properties": {"shapeName": "A"},
           "geometry": {"type": "Polygon", "coordinates": [[[0, 0], [1, 0], [1, 1], [0, 1], [0, 0]]]}}]}
 

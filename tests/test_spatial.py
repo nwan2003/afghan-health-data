@@ -15,7 +15,7 @@ def feature(name, geometry):
     return {"type": "Feature", "properties": {"shapeName": name}, "geometry": geometry}
 
 
-# Three made-up "provinces", all easy to reason about:
+# Three made-up "provinces"
 #   West   a square from lon 60-65, lat 30-35
 #   East   a square from lon 65-70, lat 30-35 with a square hole from 67-68, 32-33
 #   Empty  a MultiPolygon (one part) at lon 70-72, lat 30-32; it never contains a test point
@@ -97,7 +97,7 @@ def test_many_random_points_agree_with_a_simple_hand_written_rule():
     expected = []
     for x, y in zip(df["lon"], df["lat"]):
         if 67 <= x <= 68 and 32 <= y <= 33:
-            expected.append(UNASSIGNED)                 # inside the hole
+            expected.append(UNASSIGNED)                 
         else:
             expected.append("West" if x < 65 else "East")
     assert out["province"].tolist() == expected

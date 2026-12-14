@@ -70,11 +70,11 @@ def test_arabic_script_detection():
     "tags, expected",
     [
         (("hospital", None), "hospital"),
-        ((None, "Health Center"), "clinic"),       # spelling and case are normalised
-        ((None, "clinic;doctor"), "clinic"),       # several values: first known one wins
-        (("yes", None), "other"),                  # tag present but not a known type
-        ((None, None), "unspecified"),             # nothing at all
-        (("doctors", "dentist"), "doctors"),       # the first tag that is known wins
+        ((None, "Health Center"), "clinic"),      
+        ((None, "clinic;doctor"), "clinic"),       
+        (("yes", None), "other"),                  
+        ((None, None), "unspecified"),             
+        (("doctors", "dentist"), "doctors"),       
     ],
 )
 def test_normalise_facility_type(tags, expected):

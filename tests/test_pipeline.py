@@ -47,7 +47,7 @@ FACILITIES = {"type": "FeatureCollection", "features": [
     pt(61, 31, id="node/1", name_en="A", amenity="hospital"),
     pt(62, 32, id="node/2", name_en="B", amenity="clinic"),
     pt(66, 31, id="node/3", name_en="C", amenity="clinic"),
-    pt(75, 40, id="node/4", name_en="Far outside Afghanistan", amenity="clinic"),       # removed by cleaning
+    pt(75, 40, id="node/4", name_en="Far outside Afghanistan", amenity="clinic"),       
     pt(64.9, 36, id="node/5", name_en="In Afghanistan, outside every province", amenity="pharmacy"),
 ]}
 
@@ -76,7 +76,7 @@ WHO_SET = [("MH_12", "Suicide rate"), ("MH_4", "Mental health spending"), ("NOPE
 WB_SET = [("SH.STA.MMRT", "Maternal mortality ratio")]
 
 
-# ---- indicators -----------------------------------------------------------------
+# indicators
 def test_one_bad_indicator_does_not_stop_the_run(tmp_path, routes):
     client, _ = make_client(routes, tmp_path)
     data, status = ahd.collect_indicators(WHO_SET, WB_SET, client)
@@ -97,7 +97,7 @@ def test_a_source_can_be_skipped(tmp_path, routes):
     assert not any("ghoapi" in call[0] for call in session.calls)
 
 
-# ---- rebuild_who ------------------------------------------------------------------
+#rebuild-who
 def test_rebuild_who_writes_only_who_files(tmp_path, routes):
     client, session = make_client(routes, tmp_path)
     out = tmp_path / "who_out"
@@ -121,7 +121,7 @@ def test_who_values_survive_the_round_trip_through_the_csv_file(tmp_path, routes
     assert back["value"].tolist() == data["value"].tolist() == [6.4, 4.8]
 
 
-# ---- facilities ---------------------------------------------------------------------
+# facilities
 def test_facilities_are_counted_by_province_with_empty_ones_kept(tmp_path, routes):
     client, _ = make_client(routes, tmp_path)
     result = ahd.collect_facilities(client)
@@ -138,7 +138,7 @@ def test_facility_metadata_records_licences_and_the_unassigned_count(tmp_path, r
     assert meta["facilities"]["rows_dropped"]["outside_bbox"] == 1
 
 
-# ---- the whole thing -------------------------------------------------------------------
+# the whole thing
 def test_build_dataset_writes_every_file(tmp_path, routes):
     client, _ = make_client(routes, tmp_path)
     out = tmp_path / "out"
@@ -167,7 +167,7 @@ def test_a_second_build_uses_the_cache(tmp_path, routes):
     assert repeated and all("NOPE" in call[0] for call in repeated)   # errors are never cached
 
 
-# ---- the data that ships with the package ----------------------------------------------------
+# the data that ships with package
 def test_shareable_build_contains_no_who_data(tmp_path, routes):
     client, _ = make_client(routes, tmp_path)
     target = tmp_path / "pkgdata"

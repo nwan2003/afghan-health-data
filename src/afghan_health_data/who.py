@@ -44,13 +44,13 @@ def fetch_indicator(code, client=None, country="AFG", page_size=1000,
         try:
             payload = http.get_json(url, params=params)
         except DownloadError:
-            if skip == 0:          # maybe the server dislikes paging: try one plain request
+            if skip == 0:          # maybe the server dislikes paging, one plain request
                 payload = http.get_json(url, params={"$filter": flt})
                 return pd.DataFrame(payload.get("value", []))
             raise
         batch = payload.get("value", [])
         new = [r for r in batch if key(r) not in seen]
-        if not new:                # nothing new: stop (protects against endless loops)
+        if not new:                # nothing new: stop (against endless loops)
             break
         seen.update(key(r) for r in new)
         rows.extend(new)
