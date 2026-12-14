@@ -1,0 +1,65 @@
+{
+  "retrieved": "2026-12-12",
+  "worldbank": {
+    "license": "CC BY 4.0",
+    "attribution": "Source: World Bank Open Data, https://data.worldbank.org (CC BY 4.0).",
+    "status": [
+      {
+        "source": "World Bank",
+        "indicator_code": "SH.STA.MMRT",
+        "status": "ok",
+        "message": "",
+        "n_raw_rows": 66
+      },
+      {
+        "source": "World Bank",
+        "indicator_code": "SH.STA.SUIC.P5",
+        "status": "ok",
+        "message": "",
+        "n_raw_rows": 66
+      },
+      {
+        "source": "World Bank",
+        "indicator_code": "SH.MED.PHYS.ZS",
+        "status": "ok",
+        "message": "",
+        "n_raw_rows": 66
+      },
+      {
+        "source": "World Bank",
+        "indicator_code": "SH.MED.BEDS.ZS",
+        "status": "ok",
+        "message": "",
+        "n_raw_rows": 66
+      },
+      {
+        "source": "World Bank",
+        "indicator_code": "SH.XPD.CHEX.GD.ZS",
+        "status": "ok",
+        "message": "",
+        "n_raw_rows": 66
+      }
+    ]
+  },
+  "facilities": {
+    "facilities": {
+      "source": "HDX hotosm_afg_health_facilities (OpenStreetMap)",
+      "license": "Open Database License (ODC-ODbL)",
+      "metadata_modified": "2026-12-03T09:11:09.486853",
+      "attribution": "Data (c) OpenStreetMap contributors, ODbL 1.0; exported by HOT via HDX.",
+      "rows_dropped": {
+        "no_coordinates": 0,
+        "outside_bbox": 0,
+        "duplicates": 0
+      }
+    },
+    "boundaries": {
+      "source": "geoBoundaries gbOpen ADM1",
+      "license": "Public Domain",
+      "boundary_source": "Wikimedia, geoBoundaries",
+      "year": "2007"
+    },
+    "n_unassigned": 27
+  },
+  "who": "Not included. Use afghan_health_data.rebuild_who()."
+}

@@ -1,0 +1,39 @@
+[project]
+name = "afghan-health-data"
+version = "0.1.0"
+description = "Download, clean and combine public health data about Afghanistan (WHO, World Bank, OpenStreetMap) and report where the data gaps are."
+readme = "README.md"
+authors = [
+    { name = "Talwasa Sarwan", email = "ts3740@columbia.edu" }
+]
+requires-python = ">=3.13"
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["afghanistan", "health", "who", "world-bank", "openstreetmap", "data-gaps"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+]
+dependencies = [
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "requests>=2.34.2",
+]
+
+[project.scripts]
+afghan-health-data = "afghan_health_data.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/nwan2003/afghan-health-data"
+
+[build-system]
+requires = ["uv_build>=0.12.13,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "jupyterlab>=4.6.7",
+    "pytest>=9.2.0",
+    "sphinx>=9.2.0",
+]

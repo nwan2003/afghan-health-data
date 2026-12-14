@@ -1,0 +1,25 @@
+__pycache__/
+*.pyc
+.venv/
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+docs/_build/
+.ipynb_checkpoints/
+
+# downloaded or generated outputs 
+who_data/
+who_data_test/
+afghan_health_output/
+output/
+test_cache/
+my_cache/
+*.parquet
+.cache/
+
+# secrets
+.env
+*.key
+.pypirc
+scratch.ipynb

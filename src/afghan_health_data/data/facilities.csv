@@ -1,0 +1,642 @@
+osm_id,name,name_local,name_script,facility_type,operator_type,adm1_hdx,lon,lat,geometry_type,province
+node/7096783986,Clinic erfan,کلینیک تخصصی عرفان,latin_or_other,clinic,,Hirat,62.2514714,34.3254176,point,Herat
+way/1344507406,shfkhnh nwr,بیمارستان نور,latin_or_other,hospital,,Hirat,62.2179113,34.32617298333333,polygon,Herat
+node/12770783758,,,none,dentist,,Hirat,62.2171723,34.3353955,point,Herat
+node/13597179758,Q-Dent,,latin_or_other,dentist,,Kabul,69.1055547,34.5300654,point,Kabul
+node/13523500972,,,none,pharmacy,,Kabul,69.1066432,34.5308449,point,Kabul
+node/13597152439,Sami Hospital,,latin_or_other,hospital,,Kabul,69.1162666,34.5313155,point,Kabul
+node/13578454234,Shafaq Pharmacy,,latin_or_other,pharmacy,,Kabul,69.1181738,34.5315712,point,Kabul
+node/13505744804,Bahar Dental Clinic,,latin_or_other,dentist,,Kabul,69.1200571,34.5318116,point,Kabul
+node/13597226506,Safi Dental Complex,,latin_or_other,dentist,,Kabul,69.121451,34.5321722,point,Kabul
+node/13536542136,Dunya Behtrain Pharmacy,,latin_or_other,pharmacy,,Kabul,69.1440148,34.5322081,point,Kabul
+node/7658625482,,,none,clinic,,Kabul,69.1214798,34.5323447,point,Kabul
+node/13463908499,Erfan Sadat Pharmacy,,latin_or_other,pharmacy,,Kabul,69.1433839,34.5327079,point,Kabul
+node/13536567291,R Sharf Pharmacy,,latin_or_other,pharmacy,,Kabul,69.1424844,34.5328574,point,Kabul
+node/13463928157,Rana Medical Lab,,latin_or_other,laboratory,,Kabul,69.1427268,34.5329867,point,Kabul
+node/13463900037,Salem Dental Care,,latin_or_other,dentist,,Kabul,69.1414571,34.5333449,point,Kabul
+node/13536556303,Yazdani Pharmacy,,latin_or_other,pharmacy,,Kabul,69.1408308,34.5333669,point,Kabul
+node/13463940619,Taheri Dental Clinic,,latin_or_other,dentist,,Kabul,69.1477165,34.5333792,point,Kabul
+node/9948100453,Doctor Najib Dabiri Clinic,,latin_or_other,clinic,,Kabul,69.1414346,34.5333861,point,Kabul
+node/8806169269,nwr,انور,latin_or_other,pharmacy,,Kabul,69.1389639,34.5339406,point,Kabul
+node/8806207079,,,none,pharmacy,,Kabul,69.1387467,34.5340018,point,Kabul
+node/8916061586,shfkhnh SHt shhr,شفاخانه صحت شهر,latin_or_other,hospital,,Kabul,69.1384737,34.5340203,point,Kabul
+way/820174743,City Medical Center,شفاخانه معالجوی سیتی,latin_or_other,hospital,,Kabul,69.13814052222223,34.53411752222222,polygon,Kabul
+way/820174740,Mecca Radiology Center,مرکز رادیولوژی مکه,latin_or_other,hospital,,Kabul,69.13586558,34.534132060000005,polygon,Kabul
+node/8806169271,,,none,pharmacy,,Kabul,69.1382917,34.5341223,point,Kabul
+way/611222192,Amiri Medical Complex,امیری روغتون,latin_or_other,hospital,,Kabul,69.1036056,34.53429964,polygon,Kabul
+node/13597223060,Noor Rahman Medical Laboratory,,latin_or_other,laboratory,,Kabul,69.133874,34.5343488,point,Kabul
+way/1094686381,Kaim Hospital,شفاخانه کیم,latin_or_other,hospital,,Kabul,69.12956704,34.534735080000004,polygon,Kabul
+node/8806239636,,,none,pharmacy,,Kabul,69.1380863,34.5347589,point,Kabul
+node/7575279487,Ariana medical complex,,latin_or_other,hospital,,Kabul,69.1029945,34.5347665,point,Kabul
+node/8806213051,shfkhnh Tls,شفاخانه اطلس,latin_or_other,hospital,,Kabul,69.1381517,34.5347898,point,Kabul
+node/13597205430,Kabul Atlas Radiology Center,,latin_or_other,laboratory,,Kabul,69.1378593,34.5347952,point,Kabul
+node/8735515045,mrkhz tshkhyS lrjy (Hssyt) Zhr,مرکز تشخیص الرژی (حساسیت) اظهر,latin_or_other,clinic,,Kabul,69.1391304,34.5349671,point,Kabul
+node/8806268871,mrkhz alrjy (Hssyt) fGnstn,مرکز آلرژی (حساسیت) افغانستان,latin_or_other,clinic,,Kabul,69.1394095,34.5350803,point,Kabul
+relation/19858011,,,none,hospital,,Kabul,69.10212132962964,34.53616535555555,polygon,Kabul
+way/820174747,Global Medical Complex,گلوبل میدیکال کامپلکس,latin_or_other,hospital,,Kabul,69.14232417000001,34.53709093,polygon,Kabul
+node/13597183552,Al Madina Radiology Center,,latin_or_other,laboratory,,Kabul,69.1480999,34.5420423,point,Kabul
+node/13597201060,Barin Clinic,,latin_or_other,clinic,,Kabul,69.1259563,34.5428642,point,Kabul
+node/7049643089,khlynykh aynh SHt,کلینیک آینه صحت,latin_or_other,clinic,,Kabul,69.1408561,34.5440099,point,Kabul
+node/7916805485,الحيات روغتون AL-HAYAT HOSPITAL,,arabic,hospital,,Kabul,69.1431441,34.5466227,point,Kabul
+way/821932671,Al-Hayat,الحیات,latin_or_other,hospital,,Kabul,69.14343424,34.5466721,polygon,Kabul
+node/8000248986,شفاخانه الحیات / Al Hayat hospital,,arabic,hospital,,Kabul,69.1434665,34.5468614,point,Kabul
+node/8762298644,City Medical Laboratory,,latin_or_other,laboratory,,Kabul,69.1396383,34.5475649,point,Kabul
+node/13578395002,فیصل روغتون,شفاخانه فیصل,arabic,hospital,,Kabul,69.1440922,34.5477801,point,Kabul
+node/6575130948,,,none,pharmacy,,Kabul,69.2490053,34.5029994,point,Kabul
+node/13578395003,Adei Hospital ادې روغتون,شفاخانه ادې,arabic,hospital,,Kabul,69.233159,34.4880632,point,Kabul
+node/4417477390,Jawzjan Public Health Hospital,ریاست صحت عامه جوزجان,latin_or_other,hospital,,Jawzjan,65.7575905,36.6650923,point,Jowzjan
+node/8004417201,Hussam Dental Clinic,کلینیک دندان حسام,latin_or_other,dentist,,Jawzjan,65.7563854,36.6649791,point,Jowzjan
+node/8838139300,,,none,clinic,,Samangan,68.0294202,36.2767296,point,Samangan
+node/8838139288,dkhtr bzgl jhn gyr,داکتر بازگل جهان گیر,latin_or_other,clinic,,Samangan,68.0230139,36.2731166,point,Samangan
+node/8861927135,khlynykh dndn lbkhnd zyb,کلینیک دندان لبخند زیبا,latin_or_other,clinic,,Samangan,68.008742,36.2691435,point,Samangan
+node/8838139283,Tbbt ywnyy syd mHmdmkhdwm sdt,طبابت یونایی سید محمدمخدوم سادات,latin_or_other,clinic,,Samangan,68.0185146,36.2684887,point,Samangan
+node/8838139305,dwkhtwr mHmd llh mrdy,دوکتور محمد الله مرادی,latin_or_other,clinic,,Samangan,68.0118929,36.2672487,point,Samangan
+node/8838139281,Tbbt ywnny,طبابت یونانی,latin_or_other,clinic,,Samangan,68.0133425,36.2670062,point,Samangan
+node/8838139308,Tby lbrtwr,طبی لابراتوار,latin_or_other,clinic,,Samangan,68.011462,36.266708,point,Samangan
+node/8838139302,dyplwmh qblh prwyn,دیپلومه قابله پروین,latin_or_other,clinic,,Samangan,68.0113274,36.2664946,point,Samangan
+node/8838139306,khlynykh dndn nSf,کلینیک دندان انصاف,latin_or_other,clinic,,Samangan,68.0112243,36.2664245,point,Samangan
+node/8838139307,khsry hmkhr,اکسری همکار,latin_or_other,clinic,,Samangan,68.0115154,36.2663891,point,Samangan
+node/8855920855,mrkhz SHy chshm lshf,مرکز صحی چشم الشفا,latin_or_other,clinic,,Samangan,68.0112027,36.2663065,point,Samangan
+node/8838139303,dwkhtwr srj ldyn nZry,دوکتور سراج الدین نظری,latin_or_other,clinic,,Samangan,68.0114577,36.2662912,point,Samangan
+node/8855910850,mrkhz fzywtrpy,مرکز فزیوتراپی,latin_or_other,clinic,,Samangan,68.0113968,36.266176,point,Samangan
+node/8838139304,fwd dyjytl khsry,فواد دیجیتال اکسری,latin_or_other,clinic,,Samangan,68.0109699,36.2660322,point,Samangan
+node/8838139297,dwkhtwr ftH mHmd,دوکتور فتح محمد,latin_or_other,clinic,,Samangan,68.0112173,36.265994,point,Samangan
+node/8838139285,khlynykh dndn mywnd,کلینیک دندان میوند,latin_or_other,clinic,,Samangan,68.0109144,36.2659554,point,Samangan
+node/8838139287,qblh dyplwmh,قابله دیپلومه,latin_or_other,clinic,,Samangan,68.0119646,36.2653464,point,Samangan
+node/8838139296,khlynykh dndn,کلینیک داندان,latin_or_other,clinic,,Samangan,68.0171032,36.2648784,point,Samangan
+node/8838139291,khlynykh m`ljwy lshf,کلینیک معالجوی الشفا,latin_or_other,clinic,,Samangan,68.018655,36.2648571,point,Samangan
+node/8838139301,khlynykh tshkhSyh ltrswnd frwtn rHymy,کلینیک تشخصیه التراسوند فروتن رحیمی,latin_or_other,clinic,,Samangan,68.0173927,36.2648165,point,Samangan
+node/8838139295,khlynykh dndn jll abd,کلینیک دندان جلال آباد,latin_or_other,clinic,,Samangan,68.0173758,36.2647454,point,Samangan
+node/8838139298,lHj dwkhtwr jml ldyn qryn,الحاج دوکتور جمال الدین قرین,latin_or_other,clinic,,Samangan,68.0181385,36.2645393,point,Samangan
+node/8838139293,khlynykh dndn lmkhh,کلینیک دندان المکه,latin_or_other,clinic,,Samangan,68.0167921,36.2643833,point,Samangan
+node/8838139292,khlynykh dndn nwry,کلینیک دندان نوری,latin_or_other,clinic,,Samangan,68.0195045,36.2643577,point,Samangan
+node/8838139286,shfkhnh aryn,شفاخانه آرین,latin_or_other,clinic,,Samangan,68.0119565,36.2641636,point,Samangan
+node/8838139299,dkhtr mHmd `Zm shkh,داکتر محمد اعظم سهاک,latin_or_other,clinic,,Samangan,68.0163567,36.2637656,point,Samangan
+node/8838139284,khlynykh fyD,کلینیک فیض,latin_or_other,clinic,,Samangan,68.0213286,36.2627561,point,Samangan
+node/8838139294,dwkhtwr Hmdshh sm`,دوکتور احمدشاه سامع,latin_or_other,clinic,,Samangan,68.0197128,36.2627473,point,Samangan
+node/8838139282,shfkhnh shkhSy,شفاخانه شخصی,latin_or_other,clinic,,Samangan,68.0133809,36.2618705,point,Samangan
+node/8856550771,khlynykh dndn,کلینیک داندان,latin_or_other,clinic,,Samangan,68.0133917,36.261452,point,Samangan
+node/14019162501,Hospital,,latin_or_other,hospital,,Samangan,67.8283587,35.5558081,point,Samangan
+node/11455452069,Estiqlal Medcal Laboratory,,latin_or_other,clinic,,Kabul,69.1382363,34.4871366,point,Kabul
+way/25966581,Isteqlal Hospital,شفاخانه استقلال,latin_or_other,hospital,public/government,Kabul,69.1361579,34.48877998571428,polygon,Kabul
+node/5973860093,shfkhnh `lmy,شفاخانه عالمی,latin_or_other,hospital,,Kabul,69.0609593,34.4988624,point,Kabul
+node/5973861583,shfkhnh mm zmn,شفاخانه امام زمان,latin_or_other,hospital,,Kabul,69.0613719,34.4989828,point,Kabul
+way/1093343658,Syeed u Shuhada Hospital,,latin_or_other,hospital,,Kabul,69.05618376000001,34.49908739999999,polygon,Kabul
+node/5973860643,Alime Clinic,کلنیک عالمی,latin_or_other,clinic,,Kabul,69.0637156,34.4995883,point,Kabul
+node/7183733137,khlynykh dndn myd ysyr,کلینیک دندان امید یاسیر,latin_or_other,dentist,,Paktya,69.2308811,33.6325331,point,Paktia
+node/7183733144,khlynykh m`ljwy bsyn,کلینیک معالجوی اباسین,latin_or_other,clinic,,Paktya,69.2306769,33.6312604,point,Paktia
+node/7183733167,shfkhnh Hwzwy pkhtb,شفاخانه حوزوی پکتبا,latin_or_other,hospital,,Paktya,69.2323949,33.6308143,point,Paktia
+node/7183733172,lbrtwr Tby qsmy,لابراتوار طبی قاسمی,latin_or_other,laboratory,,Paktya,69.2306431,33.6305323,point,Paktia
+node/7183733179,lbrtwr Tby khmplkhs,لابراتوار طبی کمپلکس,latin_or_other,laboratory,,Paktya,69.2305496,33.630435,point,Paktia
+node/7183733166,shfkhnh m`ljwy rHmn,شفاخانه معالجوی رحمن,latin_or_other,hospital,,Paktya,69.2303706,33.6302278,point,Paktia
+node/7183733181,lbrtwr Tby nwy pkhty,لابراتوار طبی نوی پکتیا,latin_or_other,laboratory,,Paktya,69.2308017,33.630138,point,Paktia
+node/7183733180,lbrtwr Tby nwydllh,لابراتوار طبی نویدالله,latin_or_other,laboratory,,Paktya,69.230786,33.6297827,point,Paktia
+node/7183733143,khlynykh m`ljwy Gzy mn llh khn,کلینیک معالجوی غازی امان الله خان,latin_or_other,clinic,,Paktya,69.2303209,33.6297366,point,Paktia
+node/7183733145,khlynykh mHmdy,کلینیک محمدی,latin_or_other,clinic,,Paktya,69.2298098,33.6255553,point,Paktia
+node/7183733168,shfkhnh m`tdyn,شفاخانه معتادین,latin_or_other,hospital,,Paktya,69.2276852,33.6249604,point,Paktia
+node/7183733170,shfkhnh Hyt llh khlqyr,شفاخانه حیات الله خالقیار,latin_or_other,hospital,,Paktya,69.2276017,33.624541,point,Paktia
+node/7183733169,shfkhnh m`ljwy khymzshf,شفاخانه معالجوی کیمزشفا,latin_or_other,hospital,,Paktya,69.2294759,33.6228978,point,Paktia
+node/7183733138,khlynykh khmrn,کلینیک کامران,latin_or_other,clinic,,Paktya,69.2304675,33.6136652,point,Paktia
+way/904401225,Melon Clinic,د میلن روغتون,latin_or_other,clinic,,Paktya,69.304573175,33.609027312500004,polygon,Paktia
+node/7183733176,lbrtwr Tby wTn,لابراتوار طبی وطن,latin_or_other,laboratory,,Paktya,69.2293775,33.6031819,point,Paktia
+node/7183733163,lbrtwr Tby hywd,لابراتوار طبی هیواد,latin_or_other,laboratory,,Paktya,69.2237034,33.602305,point,Paktia
+node/7183733178,lbrtwr Tby lshf,لابراتوار طبی الشفا,latin_or_other,laboratory,,Paktya,69.2269583,33.6014025,point,Paktia
+node/7183733142,khlynykh shkhSy nby shms,کلینیک شخصی نبی شمس,latin_or_other,clinic,,Paktya,69.2291633,33.60133,point,Paktia
+node/7183733147,khlynykh shkhSy ltrswnd dkhtr khlddwst,کلینیک شخصی التراسوند داکتر خالددوست,latin_or_other,clinic,,Paktya,69.2253996,33.6005273,point,Paktia
+node/7183733164,lbrtwr Tby lmr,لابراتوار طبی لمر,latin_or_other,laboratory,,Paktya,69.2267405,33.6000655,point,Paktia
+node/7183733146,khlynykh tshkhSyh khsry,کلینیک تشخصیه اکسری,latin_or_other,clinic,,Paktya,69.226394,33.5997612,point,Paktia
+node/7183733175,khlynykh dndn Hyt,کلینیک دندان حیات,latin_or_other,dentist,,Paktya,69.226352,33.5990155,point,Paktia
+node/7183733173,khlynykh m`ljwy syf,کلینیک معالجوی سیف,latin_or_other,clinic,,Paktya,69.2262566,33.5988101,point,Paktia
+node/7183733160,shfkhnh mlkhy,شفاخانه ملکی,latin_or_other,hospital,,Paktya,69.225555,33.5985331,point,Paktia
+node/7183733162,lbrtwr Tby SHt,لابراتوار طبی صحت,latin_or_other,laboratory,,Paktya,69.226497,33.598468,point,Paktia
+node/7183733177,lbrtwr Tby syn,لابراتوار طبی سینا,latin_or_other,laboratory,,Paktya,69.2285329,33.5979946,point,Paktia
+node/7183733159,khlynykh sHrshf,کلینیک سحرشفا,latin_or_other,clinic,,Paktya,69.2292104,33.597884,point,Paktia
+node/7183733174,khlynykh m`ljwy dndn,کلینیک معالجوی دندان,latin_or_other,dentist,,Paktya,69.2265553,33.5977954,point,Paktia
+node/7183733140,khlynykh tshkhSyh hmt,کلینیک تشخصیه همت,latin_or_other,clinic,,Paktya,69.2291742,33.5977056,point,Paktia
+node/7183733141,khlynykh dndn ms`wdy,کلینیک دندان مسعودی,latin_or_other,dentist,,Paktya,69.2292456,33.5973413,point,Paktia
+node/7183733171,lbrtwr Tby `lyzy,لابراتوار طبی علیزی,latin_or_other,laboratory,,Paktya,69.2305293,33.5968517,point,Paktia
+node/7183733155,khlynykh SHt,کلینیک صحت,latin_or_other,clinic,,Paktya,69.2160042,33.5967069,point,Paktia
+node/7183733161,shfkhnh `skhry,شفاخانه عسکری,latin_or_other,hospital,,Paktya,69.2270182,33.5950769,point,Paktia
+node/7183733139,khlynykh dndn syHn,کلینیک دندان سیحان,latin_or_other,dentist,,Paktya,69.2291145,33.5948617,point,Paktia
+node/7183733165,shfkhnh hywd fyDy,شفاخانه هیواد فیضی,latin_or_other,hospital,,Paktya,69.2285349,33.5945039,point,Paktia
+way/892961348,Clinic Khaki Jabbar,کلینک ولسوالی خاکجبار,latin_or_other,clinic,,Kabul,69.3962396,34.37271842,polygon,Kabul
+way/1360073114,Shekh Mesri Hospital,,latin_or_other,hospital,,Nangarhar,70.32575790000001,34.37705806,polygon,Nangarhar
+node/1378433259,Sultani Jami Hospital,,latin_or_other,hospital,,Nangarhar,70.3229101,34.4162796,point,Nangarhar
+way/122372219,Nangarhar Nishtar Kidny Hospital,,latin_or_other,hospital,,Nangarhar,70.43040737999999,34.41745348,polygon,Nangarhar
+node/1670191607,Mental Hospital,,latin_or_other,hospital,,Nangarhar,70.4367583,34.4215028,point,Nangarhar
+node/13892079502,Dr Hasibullah house,,latin_or_other,doctors,,Nangarhar,70.4240329,34.4258565,point,Nangarhar
+node/13892079402,Dr Hasibullah and bro house,,latin_or_other,doctors,,Nangarhar,70.423902,34.4266038,point,Nangarhar
+relation/18506025,General Police Hospital,,latin_or_other,hospital,,Nangarhar,70.46581698,34.427301439999994,polygon,Nangarhar
+way/123074497,Jalalabad Medical Faculty,,latin_or_other,hospital,,Nangarhar,70.4674396,34.427611999999996,polygon,Nangarhar
+node/10081953715,Faizi Orthopedic Clinic,کلینیک ارتوپدی فیضی,latin_or_other,clinic,,Nangarhar,70.4372772,34.4355029,point,Nangarhar
+node/5356128482,Jalalabad medical complex,,latin_or_other,hospital,,Nangarhar,70.4356671,34.4362732,point,Nangarhar
+way/121880018,Mental Hospital-JAA,,latin_or_other,hospital,,Nangarhar,70.43772837142856,34.4364199,polygon,Nangarhar
+way/122898375,Jalalabad University Hospital,,latin_or_other,hospital,,Nangarhar,70.44609233333333,34.436729622222224,polygon,Nangarhar
+way/134726351,Red Cross Hospital,,latin_or_other,hospital,,Nangarhar,70.43562912000002,34.4371091,polygon,Nangarhar
+node/11097297290,Arian Dental Clinic,,latin_or_other,dentist,,Hirat,62.1924303,34.3444543,point,Herat
+node/6584179867,corner of Clinic,,latin_or_other,clinic,,Hirat,62.2045486,34.3444647,point,Herat
+node/6557359966,dwkhnh shbnh rwzy mhr,دواخانه شبانه روزی مهر,latin_or_other,pharmacy,,Hirat,62.1993074,34.3448705,point,Herat
+node/13892079510,مهر دواخانه,,arabic,pharmacy,,Hirat,62.1991088,34.3471114,point,Herat
+node/6557777927,Clinic Obaidi,کلینک عبیدی,latin_or_other,hospital,,Hirat,62.1854202,34.3478612,point,Herat
+node/6564731591,drwkhnh,داروخانه,latin_or_other,pharmacy,,Hirat,62.1842221,34.3479121,point,Herat
+node/13919206202,shfkhnh khmplkhs mfyd,شفاخانه کمپلکس مفید,latin_or_other,hospital,,Hirat,62.2017659,34.3482114,point,Herat
+node/13919213501,shfkhnh khmplkhs mfyd,شفاخانه کمپلکس مفید,latin_or_other,hospital,,Hirat,62.2025008,34.3483374,point,Herat
+node/13916752102,shfkhnh fGn trkhn,شفاخانه افغان ترکان,latin_or_other,hospital,,Hirat,62.1819827,34.3484051,point,Herat
+node/13919227902,shfkhnh fGn slmt,شفاخانه افغان سلامت,latin_or_other,hospital,,Hirat,62.2082562,34.3485534,point,Herat
+node/13919213201,bymrstn khmplkhs mhn,بیمارستان کمپلکس ماهان,latin_or_other,hospital,,Hirat,62.2068701,34.3491304,point,Herat
+node/13921837001,shfkhnh aryplw,شفاخانه آریااپلو,latin_or_other,hospital,,Hirat,62.2075024,34.3501281,point,Herat
+way/713802110,Herat Central Hospital,شفاخانه مرکزی هرات,latin_or_other,hospital,,Hirat,62.20271534,34.350529040000005,polygon,Herat
+node/13917959801,zyshgh,زایشگاه,latin_or_other,hospital,,Hirat,62.1959337,34.3503381,point,Herat
+node/6565866840,Banki Khun,بانک خون,latin_or_other,hospital,,Hirat,62.1957663,34.3503604,point,Herat
+node/13921836703,shfkhnh bn syn Hkhym,شفاخانه ابن سینا حکیم,latin_or_other,hospital,,Hirat,62.2077152,34.3505086,point,Herat
+node/13892079508,loqman hakeem,,latin_or_other,clinic,,Hirat,62.1994265,34.3505132,point,Herat
+node/13919238601,shfkhnh byn lmlly Hbyb yr,شفاخانه بین المللی حبیب یار,latin_or_other,hospital,,Hirat,62.2003309,34.3505517,point,Herat
+node/13919238602,bymrstn lqmn Hkhym,بیمارستان لقمان حکیم,latin_or_other,hospital,,Hirat,62.1993291,34.3506896,point,Herat
+node/13919845201,bymrstn tkhSSy Hkhym fryby,بیمارستان تخصصی حکیم فاریابی,latin_or_other,hospital,,Hirat,62.1957638,34.3537927,point,Herat
+node/14055549901,Hekmat Diagnostic & Medical Imaging center,مرکز تشخیصیه و ایمیجینک طبی حکمت,latin_or_other,hospital,,Hirat,62.2071498,34.355296,point,Herat
+node/13919825002,shfkhnh mhrbn,شفاخانه مهربان,latin_or_other,hospital,,Hirat,62.1918642,34.3641792,point,Herat
+node/6557359963,shfkhnh fGn ary,شفاخانه افغان آریا,latin_or_other,hospital,,Hirat,62.1986436,34.3416078,point,Herat
+node/14213645601,shfkhnh SHt sbz,شفاخانه صحت سبز,latin_or_other,hospital,,Hirat,62.2020687,34.341887,point,Herat
+node/6557359962,shfkhnh Sb,شفاخانه صبا,latin_or_other,hospital,,Hirat,62.1980964,34.3422722,point,Herat
+node/7851483133,Nawid omid pharmacy,دواخانه نوید امید,latin_or_other,pharmacy,,Kabul,69.1292398,34.5497764,point,Kabul
+node/7098425520,shfkhnh mn yshfyn,شفاخانه امان یشفین,latin_or_other,hospital,,Kabul,69.1466742,34.5508673,point,Kabul
+node/8599220168,Kidmat Hospital,شفاخانه خدمت,latin_or_other,hospital,,Kabul,69.1466359,34.551656,point,Kabul
+way/713905504,Hila Hospital,شفاخانه هیله,latin_or_other,hospital,,Kabul,69.14441479090908,34.55419606363636,polygon,Kabul
+node/7418933586,shfkhnh ary syty,شفاخانه آریا سیتی,latin_or_other,hospital,,Kabul,69.1403241,34.5569297,point,Kabul
+node/7418934986,shfkhnh m`ljwy aryn dnshml,شفاخانه معالجوی آریانا دانشمل,latin_or_other,hospital,,Kabul,69.1399508,34.5569677,point,Kabul
+way/831155979,shfkhnh mrkhzy khysh,شفاخانه مرکزی کیشا,latin_or_other,hospital,,Kabul,69.14007614,34.55705613,polygon,Kabul
+node/6609531888,ysr rwGtwn,یسرا روغتون,latin_or_other,hospital,,Kabul,69.1444469,34.5643933,point,Kabul
+node/13892079506,Refah medical complex,,latin_or_other,hospital,,Kabul,69.1454622,34.5647538,point,Kabul
+node/5628227326,Nadira Sidiqi Hospital,,latin_or_other,hospital,,Kabul,69.1216215,34.5675319,point,Kabul
+node/13892079405,zubair farman pharmacy,,latin_or_other,clinic,,Kabul,69.1469216,34.5707095,point,Kabul
+node/6631912285,Awesta Pharmacy,,latin_or_other,pharmacy,,Kabul,69.1463504,34.5710223,point,Kabul
+node/8684947173,Hamed Zaher Pharmacy,دواخانه حامد ظاهر,latin_or_other,pharmacy,,Kabul,69.145035,34.5718747,point,Kabul
+node/8489154319,shfkhnh fyDy,شفاخانه فیضی,latin_or_other,hospital,,Kabul,69.122414,34.5728698,point,Kabul
+node/8489160754,shfkhnh fGn,شفاخانه افغان,latin_or_other,hospital,,Kabul,69.1220974,34.5729552,point,Kabul
+node/5628119639,شفاخانه ارتوپیدی کمال,,arabic,hospital,,Kabul,69.0983078,34.5760998,point,Kabul
+node/8489102113,shfkhnh wrtpydy khml,شفاخانه اورتپیدی کمال,latin_or_other,clinic,,Kabul,69.0974811,34.576533,point,Kabul
+node/5834256285,pharmacy,,latin_or_other,pharmacy,,Kabul,69.1318715,34.5784444,point,Kabul
+node/5834256385,khaled pharmacy,,latin_or_other,pharmacy,,Kabul,69.1323096,34.5785263,point,Kabul
+node/4937804324,Khair Khana Hospital,شفا خانه خيرخانه,latin_or_other,hospital,,Kabul,69.1380368,34.5792043,point,Kabul
+node/7418446085,سعیدی هسپتال,,arabic,hospital,,Kabul,69.0843914,34.5810721,point,Kabul
+node/5718405828,Dr Sayed Haroon Hashimi Dental,,latin_or_other,doctors,,Kabul,69.086506,34.5876003,point,Kabul
+node/5628119626,دواخانه,,arabic,pharmacy,,Kabul,69.0796447,34.5878658,point,Kabul
+node/6383506445,Khurami hospital,شفاخانه خرمی,latin_or_other,hospital,,Kabul,69.0854374,34.5883595,point,Kabul
+node/5628111837,دواخانه,دواخانه,arabic,pharmacy,,Kabul,69.0853171,34.588703,point,Kabul
+node/5628343622,,,none,pharmacy,,Kabul,69.081657,34.5892151,point,Kabul
+node/8489039347,,,none,pharmacy,,Kabul,69.0849363,34.5894385,point,Kabul
+node/5628227239,,,none,pharmacy,,Kabul,69.0793539,34.5896676,point,Kabul
+node/8609467927,Shaikhmiran Basic Health Center,مرکز صحی اساسی شیخمیران - کلینیک شیخمیران,latin_or_other,clinic,,Daykundi,66.2456171,34.0438166,point,Daykundi
+node/8609467926,Safid Sang Primary Health Center,مرکز صحی اولیه سفید سنگ - کلینیک سفید سنگ,latin_or_other,clinic,,Daykundi,66.5065378,34.0292459,point,Daykundi
+node/8609468420,"Family Health House - Shalgham, khidir",آشیانه صحی شلغم خدیر,latin_or_other,clinic,,Daykundi,65.7715476,34.0157128,point,Daykundi
+node/8609467824,Chaharshanbe Health Center,کلینیک چهارشنبه,latin_or_other,clinic,,Daykundi,66.8028629,33.9471324,point,Daykundi
+node/12766643604,Haji Didar hospital,شفاخانه حاجی دیدار,latin_or_other,hospital,,Daykundi,66.214221,33.9071209,point,Daykundi
+node/8609467823,Pallas Comperhensive Health Center,مرکز صحی جامع پلاس - کلینیک پلاس,latin_or_other,clinic,,Daykundi,67.2238802,33.898618,point,Daykundi
+way/972785666,,,none,clinic,,Daykundi,66.87731888,33.88988611999999,polygon,Daykundi
+node/8609467923,Robat Health Center,کلینیک رباط میرامور,latin_or_other,clinic,,Daykundi,66.8773401,33.8898278,point,Daykundi
+way/972785646,,,none,pharmacy,,Daykundi,66.8777173,33.88832604285714,polygon,Daykundi
+node/12666246201,Dan pishok BHC,کلینیک دان پیشوک,latin_or_other,clinic,,Daykundi,66.1605624,33.8868063,point,Daykundi
+node/8609468320,Jawz Comperhensive Health Center,کلینیک جوز,latin_or_other,clinic,,Daykundi,66.590826,33.8755907,point,Daykundi
+node/8609468418,Watana Health Center,کلینیک فرعی وطنه,latin_or_other,clinic,,Daykundi,67.1413784,33.8612565,point,Daykundi
+node/13275376501,Shish BHC,کلینیک شیش,latin_or_other,clinic,,Daykundi,66.0226769,33.8407823,point,Daykundi
+node/8609468319,Ghojurak Health Center,کلینیک فرعی غجورک,latin_or_other,clinic,,Daykundi,67.2463781,33.8331304,point,Daykundi
+way/972839907,,,none,hospital,,Daykundi,66.71368483333333,33.77536388333333,polygon,Daykundi
+node/8609467825,Barkar Health Center - Comperhensive,کلینیک اساسی برکر,latin_or_other,clinic,,Daykundi,67.0629819,33.7703437,point,Daykundi
+node/8609468417,Eskan Hospital,شفاخانه اسکان,latin_or_other,hospital,,Daykundi,66.7887951,33.7325203,point,Daykundi
+way/1356103098,bkhsh Tfl,بخش اطفال,latin_or_other,hospital,,Daykundi,66.14956098333333,33.727030750000004,polygon,Daykundi
+node/8609468019,Kawmai Health Center,کلینیک کومی,latin_or_other,clinic,,Daykundi,65.7976542,33.682771,point,Daykundi
+node/8609467822,Nadak Health Facility,کلینیک ندک,latin_or_other,clinic,,Daykundi,66.9281595,33.6712493,point,Daykundi
+node/8609468117,Temran Health Center CHC,کلینیک تمران,latin_or_other,clinic,,Daykundi,65.7810911,33.6454018,point,Daykundi
+node/8609467917,Tamazan Health Center,کلینیک تمزان,latin_or_other,hospital,,Daykundi,66.0865645,33.6400673,point,Daykundi
+node/8609467821,Merghulam clinic,کلینیک میرغلام,latin_or_other,clinic,,Daykundi,66.8296573,33.6392783,point,Daykundi
+node/8609467925,Sarf Primary Health Center,کلینیک سرف -کلینیک صرف - مرکز صحی اولیه,latin_or_other,clinic,,Daykundi,66.3097178,33.6274206,point,Daykundi
+node/7222197913,Hosseini,حسینی,latin_or_other,pharmacy,,Kabul,69.1724305,34.5412862,point,Kabul
+node/7638299149,dwkhnh 24 s`th,دواخانه ۲۴ ساعته,latin_or_other,pharmacy,,Kabul,69.1650242,34.5411971,point,Kabul
+node/8953108656,dwkhnh blwch,دواخانه بلوچ,latin_or_other,pharmacy,,Kabul,69.1957997,34.5411813,point,Kabul
+node/8615138927,dwyh frwshy Sdyqzdh,ادویه فروشی صدیق‌زاده,latin_or_other,pharmacy,,Kabul,69.1670373,34.5411633,point,Kabul
+way/795878947,Nazo Ana OBGY Clinic,شفاخانه نسایی ولادی نازو انا,latin_or_other,hospital,,Kabul,69.16905104,34.5411454,polygon,Kabul
+node/13461819610,Hussaini Pharmacy,,latin_or_other,pharmacy,,Kabul,69.1726349,34.5410976,point,Kabul
+way/200364379,d dwd khn nZmy rwGtwn,د داود خان نظامي روغتون,latin_or_other,hospital,,Kabul,69.18901187586208,34.54099433793103,polygon,Kabul
+node/13518455811,ZNN,,latin_or_other,laboratory,,Kabul,69.166006,34.5406556,point,Kabul
+node/13578453746,Turkiye Chenar Clinic,,latin_or_other,clinic,,Kabul,69.1709872,34.5397201,point,Kabul
+way/793826704,,,none,hospital,,Kabul,69.1715461,34.539627100000004,polygon,Kabul
+way/634156324,Avesta Hospital,شفاخانه اوستا,latin_or_other,hospital,,Kabul,69.1536667,34.53957013333334,polygon,Kabul
+way/200364383,Wazir Akbar Khan hospital,,latin_or_other,hospital,,Kabul,69.18602399999999,34.539408404166664,polygon,Kabul
+node/13473421541,Habib Rohani Medical Center,,latin_or_other,clinic,,Kabul,69.1743298,34.53906,point,Kabul
+way/990675535,Indira Gandhi Childrens Hospital,ایندیرا گاندی,latin_or_other,hospital,public/government,Kabul,69.18607004285714,34.53838091428572,polygon,Kabul
+node/8180463951,Taimani Dental Clinic,کلینیک دندان تایمنی,latin_or_other,dentist,,Kabul,69.1666858,34.5374551,point,Kabul
+node/13624594751,Bayat Matter & Maternity Hospital,,latin_or_other,hospital,,Kabul,69.1901373,34.5373999,point,Kabul
+node/7207833590,DK-German Medical Centre,,latin_or_other,hospital,,Kabul,69.1579668,34.5372209,point,Kabul
+way/303804159,Kabul Orthopedic Hospital,شفاخانه اورتوپدی کابل,latin_or_other,hospital,,Kabul,69.18647932,34.53693396,polygon,Kabul
+node/7676171336,mHmd drmltwn,محمد درملتون,latin_or_other,pharmacy,,Kabul,69.1894591,34.5368859,point,Kabul
+node/8955857412,lbrtwr Tby Sdqt Hmdy,لابراتوار طبی صداقت احمدی,latin_or_other,laboratory,,Kabul,69.1895458,34.5368677,point,Kabul
+node/13523510556,Blossom Health Care Center (BHCC),,latin_or_other,clinic,,Kabul,69.1619014,34.5367272,point,Kabul
+way/746908047,Sana Medical Complex,شفاخانه معالجوی ثناء,latin_or_other,hospital,,Kabul,69.17162812000001,34.53652406,polygon,Kabul
+node/13523518133,Rasooli Dental Center,,latin_or_other,dentist,,Kabul,69.1595518,34.5362903,point,Kabul
+node/14021923101,کلینیک دندان جهان,,arabic,dentist,,Kabul,69.1678258,34.5359012,point,Kabul
+node/7138237319,Shefajo Medical Labarotary,شفاجو روغتون,latin_or_other,hospital,,Kabul,69.1801236,34.5357191,point,Kabul
+node/14006258401,Jahan Dental Clinic,,latin_or_other,dentist,,Kabul,69.1675354,34.5356151,point,Kabul
+node/14006258301,جهان د غاښونو کلینیک,کلینیک دندان جهان,arabic,dentist,,Kabul,69.1679878,34.5355866,point,Kabul
+node/8819393156,,,none,pharmacy,,Kabul,69.1489871,34.5352251,point,Kabul
+node/6041393995,DK - German Medical Diagnostic Centre,,latin_or_other,hospital,,Kabul,69.1635342,34.5350271,point,Kabul
+node/13578426194,Sigal Medical Laboratory,,latin_or_other,laboratory,,Kabul,69.1486694,34.5346465,point,Kabul
+node/8506275287,,,none,pharmacy,,Kabul,69.1996857,34.5339922,point,Kabul
+node/13578416225,Barnaa Dental Clinic,,latin_or_other,dentist,,Kabul,69.1784339,34.5339633,point,Kabul
+node/8008595397,,,none,pharmacy,,Kabul,69.1544613,34.5337203,point,Kabul
+way/1360073109,Ali Abad Hospital (Shahre Ara),شفاخانه علی آباد,latin_or_other,hospital,public/government,Kabul,69.15990749999999,34.533061266666664,polygon,Kabul
+node/7138279104,Alfalah Medical Lab,الفلاح طبی لابراتوار,latin_or_other,laboratory,,Kabul,69.199529,34.5332376,point,Kabul
+node/13536635555,Al Falah Medical Lab,,latin_or_other,laboratory,,Kabul,69.1503223,34.533191,point,Kabul
+node/8955848356,Adei Maternity hospital and laboratory,,latin_or_other,laboratory,,Kabul,69.1778186,34.5331436,point,Kabul
+node/8008613401,,,none,pharmacy,,Kabul,69.1608488,34.5327333,point,Kabul
+node/8806131659,khsyr drmltwn,اکسیر درملتون,latin_or_other,pharmacy,,Kabul,69.1655754,34.5326904,point,Kabul
+node/8008613066,khlynykh tkhSSy wrtwpdy dkhtr Zhr `thmn,کلینیک تخصصی اورتوپدی داکتر ظاهر عثمان,latin_or_other,clinic,,Kabul,69.1655419,34.5326898,point,Kabul
+way/713727067,Emergency Hospital,شفاخانه امرجنسی,latin_or_other,hospital,private/ngo,Kabul,69.17475817142858,34.532707314285716,polygon,Kabul
+node/6133148915,Alfalah Medical Laboratory,الفلاح مختبر طب,latin_or_other,laboratory,,Kabul,69.1508364,34.5324293,point,Kabul
+way/790941495,SLR Diagnostics,لابراتوار طبی SLR,latin_or_other,laboratory,,Kabul,69.17425308,34.53218438,polygon,Kabul
+way/303804173,Royal Medical Complex,روغتون رایل,latin_or_other,hospital,,Kabul,69.1762185,34.53169522,polygon,Kabul
+node/7955058985,Enayat Doctors Complex,,latin_or_other,hospital,,Kabul,69.1644744,34.5314995,point,Kabul
+way/613766019,Malalai Maternity Hospital,ملالۍ زیږنتون,latin_or_other,hospital,public/government,Kabul,69.16201067272728,34.530482990909086,polygon,Kabul
+node/8806070350,,,none,pharmacy,,Kabul,69.1634957,34.5304074,point,Kabul
+node/13536544504,Nesa Maternity Hospital,,latin_or_other,hospital,,Kabul,69.1571955,34.5301121,point,Kabul
+node/7883108815,Saba Medical Lab,لابراتوار پزشکی صبا,latin_or_other,laboratory,,Kabul,69.1726272,34.5288825,point,Kabul
+node/7883108966,,,none,pharmacy,,Kabul,69.208211,34.5274018,point,Kabul
+node/7883108712,,,none,pharmacy,,Kabul,69.2082362,34.5273591,point,Kabul
+node/7883103330,khn`n drmltwn,کنعان درملتون,latin_or_other,pharmacy,,Kabul,69.2082629,34.5270333,point,Kabul
+node/7883048338,nwy mkhrwyn drmltwn,نوی مکرویان درملتون,latin_or_other,pharmacy,,Kabul,69.208102,34.5269485,point,Kabul
+node/13463915784,Sajed Barakzai Speciality Hospital,,latin_or_other,hospital,,Kabul,69.169203,34.5265847,point,Kabul
+node/13518415800,Mustafa Noori Pharmacy,,latin_or_other,pharmacy,,Kabul,69.1704605,34.5258046,point,Kabul
+node/8640821158,,,none,pharmacy,,Kabul,69.1704587,34.5257815,point,Kabul
+way/996352654,Jamhuriat Hospital,,latin_or_other,hospital,public/government,Kabul,69.16910551875,34.52557624375,polygon,Kabul
+node/8670900203,lkhlyj Tby lbrtwr,الخلیج طبی لابراتوار,latin_or_other,laboratory,,Kabul,69.166939,34.5248486,point,Kabul
+way/366017288,Modern Omed Hospital,شفاخانه مدرن امید,latin_or_other,hospital,,Kabul,69.20362684,34.52410982,polygon,Kabul
+node/8505120620,,,none,pharmacy,,Kabul,69.1673486,34.5240947,point,Kabul
+node/8505115175,lflH,الفلاح,latin_or_other,laboratory,,Kabul,69.1675774,34.5239242,point,Kabul
+way/1350598051,,,none,hospital,,Kabul,69.19155668333333,34.523522899999996,polygon,Kabul
+node/6576335717,,,none,pharmacy,,Kabul,69.1731562,34.5206318,point,Kabul
+way/26132528,Rabia Balkhi Hospital,رابعه بلخی روغتون,latin_or_other,hospital,,Kabul,69.17727406000002,34.51904919,polygon,Kabul
+node/14074311391,khlynykh nwrkhd,کلینیک نورخدا,latin_or_other,clinic,,Balkh,67.121557,36.7403853,point,Balkh
+node/14419136601,shfkhnh Hyt lns,شفاخانه حیات النسا,latin_or_other,hospital,,Balkh,67.1079053,36.7243251,point,Balkh
+node/4591597198,Razavie,,latin_or_other,pharmacy,,Balkh,67.1235538,36.7171099,point,Balkh
+node/14435652801,shfkhnh `ly syn pmyr,شفاخانه علی سینا پامیر,latin_or_other,hospital,,Balkh,67.1247101,36.716568,point,Balkh
+node/5700163285,kesha HealthCare,شفاخانه كيشا فارابي,latin_or_other,hospital,,Balkh,67.1037101,36.7160949,point,Balkh
+way/1343549487,Mazar-e-Sharif Regional Hospital,بیمارستان منطقه ای مزارشریف,latin_or_other,hospital,,Balkh,67.10777318,36.715621080000005,polygon,Balkh
+node/4591597110,Parween Clinic,كلينيك قابله پروين,latin_or_other,clinic,,Balkh,67.1200477,36.7129656,point,Balkh
+node/8442131363,Refah Dental Clinic,كلينيك دندانپزشکی رفاه,latin_or_other,dentist,,Balkh,67.130548,36.7101352,point,Balkh
+node/6004367487,"AsiaPharma Medical Equipment Co.,ltd",,latin_or_other,pharmacy,,Balkh,67.1035568,36.708792,point,Balkh
+node/12329201842,Darab Ahaddi Dental Clinic,,latin_or_other,dentist,,Balkh,67.1043996,36.708285,point,Balkh
+node/6363455859,Ghafoory Dental Clinic,كلينيك دندان غفوري,latin_or_other,dentist,,Balkh,67.1098036,36.703622,point,Balkh
+node/5614604624,Aamoon Ophthalmic Center,,latin_or_other,hospital,,Balkh,67.1142906,36.7035105,point,Balkh
+node/13596746668,Sarf Clinic,,latin_or_other,clinic,,Daykundi,66.3142057,33.6088909,point,Daykundi
+node/8609468017,Qukhor Health Center,کلینیک قخور,latin_or_other,clinic,,Daykundi,66.0031602,33.5872891,point,Daykundi
+node/8609467819,Kesaw Hospital,شفاخانه کیسو,latin_or_other,hospital,,Daykundi,65.827059,33.4354341,point,Daykundi
+node/13279296902,Dentist,کلینیک دندان,latin_or_other,dentist,,Daykundi,65.8275112,33.4346599,point,Daykundi
+node/13279297201,Pharmacy,فارمسی,latin_or_other,pharmacy,,Daykundi,65.8272292,33.4345523,point,Daykundi
+way/1213996633,Almito,کلینیک المیتو,latin_or_other,clinic,,Ghazni,67.36059621250001,33.2244600875,polygon,Ghanzi
+way/1128226846,Ali Abad Clinic,کلینیک علی آباد,latin_or_other,clinic,government,Ghazni,67.78328954000001,33.1995097,polygon,Ghanzi
+way/1212686468,Mohammd Rasolulah,(ص)شفاخانه محمد رسول الله,latin_or_other,hospital,,Ghazni,67.54657686666667,33.15224095,polygon,Ghanzi
+way/1211995221,Shuhada Hospital,شفاخانه شهدا,latin_or_other,hospital,government,Ghazni,67.45073891999999,33.1348523,polygon,Ghanzi
+way/1213232173,Baba Clinic,کلینیک بابه,latin_or_other,clinic,,Ghazni,67.28271781818181,33.03891013636364,polygon,Ghanzi
+node/8879218835,mrkhzSHy fr`y dwd,مرکزصحی فرعی داود,latin_or_other,clinic,,Ghazni,67.615015,33.0258802,point,Ghanzi
+way/1209266755,Emam Ali Hospital,شفاخانه امام علی,latin_or_other,hospital,,Ghazni,67.5033772,33.0198135,polygon,Ghanzi
+way/779265880,,,none,clinic,,Ghazni,67.5304449857143,32.9416692,polygon,Ghanzi
+way/779265879,khlynykh ngwry,کلینیک انگوری,latin_or_other,clinic,,Ghazni,67.53009726,32.94164848,polygon,Ghanzi
+way/779265878,,,none,clinic,,Ghazni,67.52985340000001,32.94164186,polygon,Ghanzi
+node/8879148481,Dihmorda Clinic,مرکزصحی اساسی دهمرده,latin_or_other,clinic,,Ghazni,67.4109308,32.86089,point,Zabul
+way/959668545,,,none,clinic,,Ghazni,67.41096221999999,32.8609,polygon,Zabul
+node/10941539205,nny G khwr,نانی اغا کور,latin_or_other,hospital,,Kandahar,66.0954898,31.6853762,point,Kandahar
+way/1344785799,Bilal Hospital,بلال روغتون,latin_or_other,hospital,,Kandahar,65.7155248,31.62128272857143,polygon,Kandahar
+way/1245935169,chynyy shfkhnh,چينايي شفاخانه,latin_or_other,hospital,government,Kandahar,65.67973071,31.62095579,polygon,Kandahar
+way/386909113,d sr myshty twlnh,د سرې مياشتي ټولنه,latin_or_other,clinic,,Kandahar,65.68110602499999,31.618167583333328,polygon,Kandahar
+way/473032503,"Faculty of Medicine, Faculty of Stomatology, Teaching Hospital",,latin_or_other,hospital,,Kandahar,65.7603642375,31.615668825,polygon,Kandahar
+way/1245933323,d mhmnd rwGtwn,د مهمند روغتون,latin_or_other,hospital,private,Kandahar,65.68516389375,31.61524105625,polygon,Kandahar
+way/386898668,d `ynw zyRwn khlynykh,د عینو زیږون کلینیک,latin_or_other,clinic,,Kandahar,65.69881645,31.613491883333335,polygon,Kandahar
+way/388628508,Allahi Farhad Hospital,د الهادي فرهاد روغتون,latin_or_other,hospital,,Kandahar,65.69952286,31.61290132,polygon,Kandahar
+way/386898669,d `m rwGty ryst,د عامې روغتیا ریاست,latin_or_other,clinic,government,Kandahar,65.69669671428571,31.612646971428575,polygon,Kandahar
+way/388620882,syl m`ljwy rwGtwn,سيال معالجوي روغتون,latin_or_other,hospital,,Kandahar,65.70261574999999,31.61236343,polygon,Kandahar
+way/388657576,Momand Hospital,,latin_or_other,hospital,,Kandahar,65.68524532,31.6117358,polygon,Kandahar
+node/12376359438,,,none,other,,Kandahar,65.6560988,31.609994,point,Kandahar
+node/13597390826,Hamid Curative Clinic,حامد معالجوي کلینیک,latin_or_other,clinic,private,Khost,70.0874998,33.3821681,point,Khost
+way/894548666,Clinic,کلینک,latin_or_other,hospital,,Paktya,69.45016588,33.67218162,polygon,Paktia
+way/559082762,Sayed Karam Clinic,سید کرم روغتون,latin_or_other,hospital,,Paktya,69.38184220000001,33.694491,polygon,Paktia
+way/904399310,Machal Gho Clinic,د مچلغو روغتون,latin_or_other,clinic,,Paktya,69.38028503000001,33.758748149999995,polygon,Paktia
+way/904394229,Mirzaka Clinic,د میرزکی ولسوالۍ روغتون,latin_or_other,clinic,,Paktya,69.48722842000001,33.76825266,polygon,Paktia
+way/386824159,Shahid Fazal Rahman Chamkani Houspital,شهید فضل الرحمان څمکنی روغتون,latin_or_other,hospital,,Paktya,69.81817376363637,33.80332870909091,polygon,Paktia
+way/461340476,Nargasi First AIED Houspital,,latin_or_other,hospital,,Paktya,69.87708194,33.82909266,polygon,Paktia
+node/1513950686,Shadal Health Clinic,,latin_or_other,hospital,,Nangarhar,70.6646664,34.0905971,point,Nangarhar
+way/131363320,,,none,dentist,,Nangarhar,70.47185572000001,34.18499494,polygon,Nangarhar
+way/131362715,,,none,clinic,,Nangarhar,70.48545366,34.20465522,polygon,Nangarhar
+node/1524299009,Agam hospital,,latin_or_other,hospital,,Nangarhar,70.2774307,34.2073485,point,Nangarhar
+way/131362645,Mental Hospital,,latin_or_other,hospital,,Nangarhar,70.48675045714286,34.21092744285714,polygon,Nangarhar
+node/1524295334,Ghani kheel Health Hospital,غني خېل روغتون,latin_or_other,hospital,,Nangarhar,70.8067767,34.2147872,point,Nangarhar
+way/380556403,,,none,hospital,,Nangarhar,70.99122967058824,34.235790235294125,polygon,Nangarhar
+node/7035899085,Farooqi Clinic,,latin_or_other,clinic,,Nangarhar,70.639468,34.255497,point,Nangarhar
+node/1447844112,Rdat Hospital,,latin_or_other,hospital,,Nangarhar,70.5678939,34.2570657,point,Nangarhar
+way/130518714,Sajad Health Clinic,,latin_or_other,clinic,,Nangarhar,70.35297231111112,34.27133495555555,polygon,Nangarhar
+node/1732053101,Hesarak Darmaltoon(Hesarak Hospital,,latin_or_other,hospital,,Nangarhar,69.7971735,34.2929644,point,Nangarhar
+node/1732052421,Dr Nazir Darmalton,,latin_or_other,pharmacy,,Nangarhar,69.8058287,34.2984754,point,Nangarhar
+way/527506298,,,none,hospital,,Nangarhar,69.79346861428571,34.31822141428571,polygon,Nangarhar
+node/13917991103,shfkhnh qrh bG,شفاخانه قره باغ,latin_or_other,hospital,,Hirat,61.7759817,34.9378669,point,Herat
+node/6383506616,,,none,pharmacy,,Kabul,69.080124,34.5910199,point,Kabul
+node/5628227243,کلینک کهکشان,,arabic,clinic,,Kabul,69.0832032,34.5927073,point,Kabul
+node/5628227038,United medical complex,,latin_or_other,hospital,,Kabul,69.0792512,34.6122535,point,Kabul
+node/4879822822,Qala-e-Dasht Clinic,,latin_or_other,clinic,,Kabul,69.0909531,34.658932,point,Kabul
+node/8881993787,Behzadi Clinic(mrkhz SHy bhzdy),Behzadi Clinic(مرکز صحی بهزادی),latin_or_other,clinic,,Kabul,69.0393489,34.7051143,point,Kabul
+node/8489144457,jn mHmd khyrndysh,جان محمد خیراندیش,latin_or_other,pharmacy,,Kabul,69.0746756,34.8290059,point,Kabul
+way/828156265,Sheikh Ali Hospital,شفاخانه بیست بستر شیخ علی,latin_or_other,hospital,,Parwan,68.45490301538463,34.928744361538456,polygon,Parwan
+node/7731877721,,,none,pharmacy,,Parwan,68.8562992,34.9971898,point,Parwan
+node/7731877720,,,none,pharmacy,,Parwan,68.855736,34.997471,point,Parwan
+node/12369043360,,,none,doctors,,Parwan,69.1179326,35.2734252,point,Parwan
+node/11028595725,New Kawsar Pharmacy,نوی کوثر درملتون,latin_or_other,pharmacy,,Khost,69.9152488,33.3376376,point,Khost
+way/443615847,Shifa Khanah,شفاخانه,latin_or_other,hospital,,Khost,69.9226541,33.34229828,polygon,Khost
+way/558704281,Khost Civil Hospital,,latin_or_other,pharmacy,,Khost,69.85776171666667,33.344023566666664,polygon,Khost
+node/13310000801,nSr frmsy,نصر فارمسی,latin_or_other,pharmacy,,Kabul,69.3603773,34.5549061,point,Kabul
+node/12360986400,Mahtab hospital,,latin_or_other,hospital,,Kabul,69.1494378,34.5539674,point,Kabul
+node/8654648615,khlbnykh dndn dkhtr frydh dhbyH Hbyby,کلبنیک دندان داکتر فریده ذبیح حبیبی,latin_or_other,dentist,,Kabul,69.1629074,34.5530852,point,Kabul
+node/7068623146,asy lbrtwr,آسیا لابراتوار,latin_or_other,laboratory,,Kabul,69.1645436,34.5500298,point,Kabul
+node/8664649095,khlynykh dndn hmdrd,کلینیک دندان همدرد,latin_or_other,dentist,,Kabul,69.1531728,34.5493149,point,Kabul
+node/8664639301,,,none,pharmacy,,Kabul,69.1545212,34.5477731,point,Kabul
+node/12369296040,Avicenna Rehabilitation Center,مركز ابن سينا لإعادة التأهيل,latin_or_other,clinic,,Kabul,69.2560208,34.5472472,point,Kabul
+node/7083493852,,,none,pharmacy,,Kabul,69.155466,34.5471849,point,Kabul
+node/13518763157,Hamed Masoud Pharmacy,,latin_or_other,pharmacy,,Kabul,69.1680619,34.5469448,point,Kabul
+node/8664638131,bhzd drmltwn,بهزاد درملتون,latin_or_other,pharmacy,,Kabul,69.1567864,34.5463894,point,Kabul
+node/8664647946,,,none,pharmacy,,Kabul,69.1576571,34.5458783,point,Kabul
+node/8654623375,khlynykh dndn dkhtr m`mrzdh,کلینیک دندان داکتر معمارزاده,latin_or_other,dentist,,Kabul,69.1660881,34.5455576,point,Kabul
+node/8654658276,lshf drmltwn,الشفاء درملتون,latin_or_other,pharmacy,,Kabul,69.1661321,34.5454756,point,Kabul
+node/13597177286,M. S. Hashimi Pharmacy,,latin_or_other,pharmacy,,Kabul,69.1587956,34.5449844,point,Kabul
+node/7098057300,Hareer Dental,,latin_or_other,clinic,,Kabul,69.1667109,34.5449477,point,Kabul
+node/13461814037,Turkish Clinic,,latin_or_other,clinic,,Kabul,69.1664628,34.5448012,point,Kabul
+node/13473429594,Apple Dental Clinic,,latin_or_other,dentist,,Kabul,69.1592554,34.5446798,point,Kabul
+node/8664650942,,,none,dentist,,Kabul,69.1601316,34.5443399,point,Kabul
+node/8664638132,,,none,dentist,,Kabul,69.1605181,34.5441351,point,Kabul
+node/8415150483,khlynbkh dndn hll,کلینبک دندان هلال,latin_or_other,dentist,,Kabul,69.1670606,34.5440191,point,Kabul
+node/13624663050,Hayat Medical Hospital,,latin_or_other,hospital,,Kabul,69.255681,34.5437941,point,Kabul
+node/8664648897,dwkhnh nwy tymny,دواخانه نوی تایمنی,latin_or_other,pharmacy,,Kabul,69.1607625,34.5437307,point,Kabul
+node/8664609375,,,none,pharmacy,,Kabul,69.1611216,34.5435429,point,Kabul
+node/8664589442,khlynykh dndn hmywn s`yd,کلینیک دندان همایون سعید,latin_or_other,dentist,,Kabul,69.1611808,34.5435095,point,Kabul
+node/8664638114,khlynykh dndn bwdhr,کلینیک دندان ابوذر,latin_or_other,dentist,,Kabul,69.1612834,34.5434378,point,Kabul
+node/8664620946,Hjz drmltwn,حجاز درملتون,latin_or_other,pharmacy,,Kabul,69.1618197,34.5431118,point,Kabul
+node/8664649096,khlynykh dndn khbry,کلینیک دندان اکبری,latin_or_other,dentist,,Kabul,69.1618996,34.543072,point,Kabul
+node/7658568229,Rahimyar,رحیمیار,latin_or_other,pharmacy,,Kabul,69.1671967,34.543054,point,Kabul
+node/13461841921,Amir Dental,,latin_or_other,dentist,,Kabul,69.1698122,34.5427813,point,Kabul
+node/7640415463,,,none,dentist,,Kabul,69.1695879,34.5425315,point,Kabul
+node/7640415464,,,none,pharmacy,,Kabul,69.1695343,34.5425183,point,Kabul
+node/8420003935,,,none,pharmacy,,Kabul,69.168352,34.5421808,point,Kabul
+node/7796811509,Nazeri Pharmacy,ادویه فروشی ناظری,latin_or_other,pharmacy,,Kabul,69.1670185,34.5415464,point,Kabul
+way/392457339,,,none,doctors,,Badakhshan,71.44491832000001,37.116775000000004,polygon,Badakhshan
+way/346023845,,,none,hospital,,Badakhshan,70.57119491111112,37.11889464444445,polygon,Badakhshan
+way/392444602,,,none,doctors,,Badakhshan,71.45361316,37.17974006,polygon,Badakhshan
+way/393630751,Health Post,,latin_or_other,doctors,,Badakhshan,71.43836548,37.219871620000006,polygon,Badakhshan
+way/1263368403,Pamir Khord Sub Health Center,,latin_or_other,clinic,,Badakhshan,74.13051381999999,37.231492779999996,polygon,Badakhshan
+node/14271110901,,,none,clinic,,Badakhshan,74.1306138,37.2315158,point,Badakhshan
+node/3973541448,Doctor's Surgery,,latin_or_other,doctors,,Badakhshan,70.9282287,37.3092048,point,Badakhshan
+way/394282091,Doctor's Surgery,,latin_or_other,doctors,,Badakhshan,71.46558245,37.33853568333333,polygon,Badakhshan
+node/3972971052,,,none,doctors,,Badakhshan,71.4655825,37.3385535,point,Badakhshan
+way/392285167,First Aid Office,,latin_or_other,doctors,,Badakhshan,71.4940295,37.37394848,polygon,Badakhshan
+node/3970847840,Clinic,,latin_or_other,doctors,,Badakhshan,71.4926598,37.4722439,point,Badakhshan
+node/11096537205,,,none,pharmacy,,Badakhshan,71.5343383,37.4873041,point,Badakhshan
+node/12076828873,Беморхонаи вилоятии шаҳри Хоруғ,,latin_or_other,hospital,,Badakhshan,71.5331754,37.4874821,point,Badakhshan
+node/11096537705,,,none,pharmacy,,Badakhshan,71.5340049,37.4877392,point,Badakhshan
+node/6536282585,,,none,dentist,,Badakhshan,71.5374606,37.4883478,point,Badakhshan
+way/173347955,,,none,pharmacy,,Badakhshan,71.53395706363636,37.4888010909091,polygon,Badakhshan
+node/12076828869,Азиз Ко,,latin_or_other,pharmacy,,Badakhshan,71.5341374,37.4888923,point,Badakhshan
+node/11096473205,,,none,dentist,,Badakhshan,71.5338305,37.4896654,point,Badakhshan
+node/14143700805,Dentist,,latin_or_other,dentist,,Badakhshan,71.5338204,37.4897103,point,Badakhshan
+node/12077003701,Беморхона ва дармогоҳи РВКД ВМКБ,,latin_or_other,hospital,,Badakhshan,71.5210622,37.4954562,point,Badakhshan
+node/12073022835,Бунгоҳи саломатии,,latin_or_other,doctors,,Badakhshan,71.5061628,37.526823,point,Badakhshan
+way/393598123,Doctor's Surgery,,latin_or_other,doctors,,Badakhshan,71.49207535999999,37.55518704,polygon,Badakhshan
+node/3968083191,Doctor's Surgery,,latin_or_other,doctors,,Badakhshan,71.4920864,37.5552016,point,Badakhshan
+way/379529361,,,none,doctors,,Badakhshan,71.51663336,37.571289179999994,polygon,Badakhshan
+way/392951760,,,none,hospital,,Badakhshan,71.51424152,37.58171546,polygon,Badakhshan
+way/379547556,,,none,doctors,,Badakhshan,71.51479402000001,37.582774459999996,polygon,Badakhshan
+node/3966387072,Doctor's Surgery,,latin_or_other,doctors,,Badakhshan,71.5123651,37.6247671,point,Badakhshan
+way/391712804,First Aid Post,,latin_or_other,doctors,,Badakhshan,71.54655004,37.6963033,polygon,Badakhshan
+way/413517903,First Aid Post,,latin_or_other,doctors,,Badakhshan,71.55292277142857,37.72082575714286,polygon,Badakhshan
+way/391065004,Бунгоҳи тиббӣ,,latin_or_other,doctors,,Badakhshan,71.54513890000001,37.74743634,polygon,Badakhshan
+node/6586550879,Дорухона,,latin_or_other,pharmacy,,Badakhshan,70.1671515,37.8893001,point,Badakhshan
+node/3965903092,,,none,doctors,,Badakhshan,71.3752071,37.8995128,point,Badakhshan
+node/3965912725,,,none,doctors,,Badakhshan,71.3783986,37.9013533,point,Badakhshan
+way/393305722,Doctors Surgery,,latin_or_other,doctors,,Badakhshan,71.37835584444446,37.90134406666667,polygon,Badakhshan
+way/375954266,Doctors Surgery,,latin_or_other,doctors,,Badakhshan,71.38806726,37.914328139999995,polygon,Badakhshan
+node/3949405978,,,none,doctors,,Badakhshan,71.2557017,37.9284855,point,Badakhshan
+node/3947840174,,,none,doctors,,Badakhshan,71.4574648,37.9364928,point,Badakhshan
+node/3815401162,Maternity department,,latin_or_other,hospital,,Badakhshan,71.563534,37.9447824,point,Unassigned
+node/3815400084,Children's department,,latin_or_other,clinic,,Badakhshan,71.5635948,37.944952,point,Unassigned
+way/339688460,,,none,hospital,,Badakhshan,71.56450108749999,37.94484416875,polygon,Unassigned
+way/378118996,Stomatology,,latin_or_other,dentist,,Badakhshan,71.5656337,37.945198700000006,polygon,Unassigned
+node/3468943436,,,none,pharmacy,,Badakhshan,71.5577448,37.9452122,point,Unassigned
+node/3815418263,"laboratory (blood test, urine analysis)",,latin_or_other,laboratory,,Badakhshan,71.5650968,37.9452746,point,Unassigned
+node/3815416536,physiotherapy (therapeutic massage room),,latin_or_other,other,,Badakhshan,71.5650769,37.9453891,point,Unassigned
+node/3792918334,,,none,doctors,,Badakhshan,71.56498,37.9455841,point,Unassigned
+node/3815393189,Sanitation service,,latin_or_other,other,,Badakhshan,71.564465,37.9456648,point,Unassigned
+node/3792918344,,,none,pharmacy,,Badakhshan,71.5647338,37.9457167,point,Unassigned
+node/3468858455,,,none,pharmacy,,Badakhshan,71.5647868,37.9459558,point,Unassigned
+node/10252757626,,,none,pharmacy,,Badakhshan,71.5658668,37.9464502,point,Unassigned
+node/10252757628,Aga Khan Health Service Rushon,,latin_or_other,clinic,,Badakhshan,71.5659016,37.9464819,point,Unassigned
+node/12069507658,,,none,pharmacy,,Badakhshan,71.5566203,37.9477971,point,Unassigned
+node/12069357906,Бунгоҳи тибби нурвуми деҳаи Баррушон,,latin_or_other,doctors,,Badakhshan,71.4809497,37.9503642,point,Unassigned
+way/377939182,Маркази саломатии деҳаи Дерзуд,,latin_or_other,doctors,,Badakhshan,71.50276814,37.95631769999999,polygon,Unassigned
+way/378668006,,,none,doctors,,Badakhshan,71.27655956,37.96015484,polygon,Badakhshan
+node/5181150422,medical,,latin_or_other,hospital,,Badakhshan,70.364707,38.042188,point,Badakhshan
+node/12230448922,Health Center,,latin_or_other,doctors,,Badakhshan,71.332241,38.1103825,point,Badakhshan
+node/3752531645,Darvoz District Hospital,,latin_or_other,hospital,,Badakhshan,70.7897017,38.4513853,point,Badakhshan
+node/12063087622,,,none,pharmacy,,Badakhshan,70.7898922,38.4515733,point,Badakhshan
+node/12063087625,,,none,pharmacy,,Badakhshan,70.7901615,38.4527028,point,Badakhshan
+node/12063087596,,,none,pharmacy,,Badakhshan,70.7904104,38.4528289,point,Badakhshan
+way/392544844,Doctor's Surgery,,latin_or_other,doctors,,Badakhshan,70.83027525,38.454198350000006,polygon,Badakhshan
+node/3957627602,,,none,doctors,,Badakhshan,70.8302624,38.454192,point,Badakhshan
+way/1561880424,,,none,pharmacy,,Maidan Wardak,68.47300281999999,34.4357394,polygon,Wardak
+way/749123927,,,none,hospital,,Kabul,69.08493048,34.47113812,polygon,Kabul
+way/699685336,CURE International Hospital of Kabul,شفاخانه بین المللی کیور,latin_or_other,hospital,,Kabul,69.12418393749999,34.473544968750005,polygon,Kabul
+way/925064260,Afshar Hospital,شفاخانه افشار,latin_or_other,hospital,,Kabul,69.08249023636364,34.475801281818185,polygon,Kabul
+way/929491018,Ghazanfar Hospital,شفاخانه غظنفر,latin_or_other,hospital,,Kabul,69.06622847999999,34.479250640000004,polygon,Kabul
+way/1518643336,khlynykh rwdbr,کلینیک رودبار,latin_or_other,clinic,,Nimroz,62.58290428,30.1496773,polygon,Nimruz
+way/1266635784,khlynykh SHy chrbrjkh,کلینیک صحی چاربرجک,latin_or_other,clinic,,Nimroz,62.057746339999994,30.278779000000004,polygon,Nimruz
+way/1008395885,bymrstn shhd hyrmnd,بیمارستان شهدا هیرمند,latin_or_other,hospital,,Nimroz,61.798086819999995,31.138175339999997,polygon,Nimruz
+node/8507234875,khlynykh GrGry,کلینیک غرغری,latin_or_other,clinic,,Nimroz,62.6236658,31.4463545,point,Nimruz
+node/8507234874,khlynykh jm`h GrGry,کلینیک جامعه غرغری,latin_or_other,clinic,,Nimroz,62.6345001,31.448729,point,Nimruz
+node/13306170849,khlynykh shsh abh,کلینیک شش آبه,latin_or_other,clinic,,Nimroz,62.6978845,31.5122246,point,Nimruz
+node/13306163142,khlnykh mzt,کلنیک مازات,latin_or_other,clinic,,Nimroz,62.7316659,31.5404064,point,Nimruz
+node/9024716956,MSF Lashkar Gah,ایم ایس ایف لشکر گاہ,latin_or_other,clinic,ngo,Hilmand,64.3555121,31.5809432,point,Helmand
+way/973102628,Bust Hospital,بُست روغتون,latin_or_other,hospital,ngo,Hilmand,64.35528602,31.581490789999997,polygon,Helmand
+node/12357489239,Surgical Centre for War Victims,,latin_or_other,clinic,,Hilmand,64.3716511,31.5938393,point,Helmand
+node/11573258307,Karta E Lagan Clinic,,latin_or_other,clinic,government,Hilmand,64.3751757,31.5948982,point,Helmand
+node/11576349800,Malika Suraya Hospital,,latin_or_other,hospital,government,Hilmand,64.3718922,31.6020715,point,Helmand
+way/1011967172,khlynykh,کلينيک,latin_or_other,hospital,,Kandahar,65.62643245,31.616993649999998,polygon,Kandahar
+way/1191520233,,,none,clinic,,Kandahar,65.60927548750001,31.618173999999996,polygon,Kandahar
+node/8366715044,khlynykh lwkhy,کلینیک لوخی,latin_or_other,other,,Nimroz,62.8816952,31.6296694,point,Nimruz
+way/1237645423,d tyty dwkhnh,د ټيټي دواخانه,latin_or_other,clinic,,Kandahar,65.6138904,31.64524032,polygon,Kandahar
+node/14279666101,jlrgy,جلرگی,latin_or_other,hospital,,Nimroz,63.2654576,31.8312378,point,Nimruz
+node/8615485298,,,none,hospital,,Ghor,64.4156474,33.5224259,point,Ghor
+node/8040044377,,,none,clinic,,Parwan,69.2736908,35.0917042,point,Kapisa
+way/1454581345,Mahmud-i-Raqi Provincial Hospital,د محمود راقي ولايتي روغتون,latin_or_other,hospital,,Kapisa,69.35839309999999,35.02112724,polygon,Parwan
+way/127503551,Ploeclinic Markazai & Eye Center,,latin_or_other,hospital,,Kabul,69.17230900000001,34.51461098,polygon,Kabul
+way/928106729,d mywnd tdrysy rwGtwn,د میوند تدریسي روغتون,latin_or_other,hospital,,Kabul,69.17427812962963,34.513963644444445,polygon,Kabul
+node/8027544381,shfkhnh m`ljwy bstrdr nwy lqmn Hkhym,شفاخانه معالجوی بستردار نوی لقمان حکیم,latin_or_other,hospital,,Kabul,69.1683483,34.5120168,point,Kabul
+way/560978711,Ibni Sina Hospital,ابن سینا روغتون,latin_or_other,hospital,public/government,Kabul,69.16660465882353,34.511363661764705,polygon,Kabul
+node/12388601054,Khan Hospital,خان روغتون,latin_or_other,hospital,,Kabul,69.1978464,34.5113573,point,Kabul
+node/8502343383,,,none,pharmacy,,Kabul,69.1511681,34.5106938,point,Kabul
+node/8505068240,,,none,pharmacy,,Kabul,69.1581272,34.5104115,point,Kabul
+way/945178872,Habib Dental Clinic & Academy,,latin_or_other,hospital,private,Kabul,69.2348583,34.50940314,polygon,Kabul
+node/9319490042,Darman Polyclinic,درمان پولی کلینک,latin_or_other,clinic,,Kabul,69.2372361,34.507776,point,Kabul
+node/10762340306,Khataman nabiyin,,latin_or_other,hospital,,Kabul,69.1495179,34.5046281,point,Kabul
+way/1551310557,,,none,hospital,,Hirat,62.14941037999999,34.37888,polygon,Herat
+relation/18305660,khlnykh dwlty jbry'yl,کلنیک دولتی جبرئیل,latin_or_other,hospital,government,Hirat,62.14084517272727,34.37890161818182,polygon,Herat
+node/8439930429,Taj Medical Hospital,شفاخانه معالجوی تاج,latin_or_other,hospital,,Kabul,69.1387726,34.500724,point,Kabul
+node/10559574133,Arman Gharb,,latin_or_other,clinic,,Kabul,69.0742254,34.500847,point,Kabul
+node/10559580418,Amiri Gharb,,latin_or_other,hospital,,Kabul,69.0771982,34.5013045,point,Kabul
+node/10552730831,Clinic 50 bestar Dashte Barchi,,latin_or_other,clinic,community,Kabul,69.0736191,34.5013123,point,Kabul
+way/577639525,Watan Hospital,شفاخانه معالجوی وطن,latin_or_other,hospital,,Kabul,69.08166996,34.50155928,polygon,Kabul
+way/1336509472,Tank-e-tail hospital,,latin_or_other,hospital,,Kabul,69.07353826666666,34.501619,polygon,Kabul
+node/5537100453,,,none,hospital,,Kabul,69.0818161,34.5016545,point,Kabul
+node/5537113562,Watan Hospital,,latin_or_other,hospital,,Kabul,69.0816918,34.5016794,point,Kabul
+way/1093349306,Ramoz Eys Hospital,,latin_or_other,hospital,,Kabul,69.08333465,34.50198485,polygon,Kabul
+way/710563825,shfkhnh jnH,شفاخانه جناح,latin_or_other,hospital,,Kabul,69.09902996363637,34.502791054545455,polygon,Kabul
+node/8133091130,khlynykh srp khbl syrt,کلینیک سراپا کابل سیرت,latin_or_other,clinic,,Kabul,69.1341262,34.5029524,point,Kabul
+way/1125514811,Clinic jame polekhoshk,کلینیک جامع پلخشک(کلینیک چهل دختران),latin_or_other,clinic,,Kabul,69.03608693999999,34.50366134,polygon,Kabul
+node/8639728768,,,none,pharmacy,,Kabul,69.1353562,34.5043164,point,Kabul
+node/8612133971,khlynykh dhn w dndn shyn,کلینیک دهان و دندان شاین,latin_or_other,dentist,,Kabul,69.1370292,34.5047649,point,Kabul
+node/8612132002,shfkhnh `ly syn,شفاخانه علی سینا,latin_or_other,hospital,,Kabul,69.1334667,34.5048167,point,Kabul
+node/8612109340,lbrtwr Tby syty,لابراتوار طبی سیتی,latin_or_other,laboratory,,Kabul,69.1351812,34.5048378,point,Kabul
+node/8612131578,khlynykh dndn aryn,کلینیک دندان آریانا,latin_or_other,dentist,,Kabul,69.1363865,34.5050359,point,Kabul
+node/8133079048,shfkhnh mdrn khrymy mdykhl khmplkhs,شفاخانه مدرن کریمی مدیکل کامپلکس,latin_or_other,hospital,,Kabul,69.133442,34.5050643,point,Kabul
+node/8612115496,shfkhnh jldy w zybyy zytwn,شفاخانه جلدی و زیبایی زیتون,latin_or_other,hospital,,Kabul,69.1391319,34.5055693,point,Kabul
+node/8612131579,,,none,pharmacy,,Kabul,69.139288,34.5055766,point,Kabul
+node/8639646045,khlynykh dndn hll,کلینیک دندان هلال,latin_or_other,dentist,,Kabul,69.1404218,34.5058316,point,Kabul
+node/8012165366,shfkhnh lkhyr,شفاخانه الخیر,latin_or_other,hospital,,Kabul,69.1261551,34.5062982,point,Kabul
+node/5973874361,shfkhnh dkhtr GDnfr,شفاخانه داکتر غضنفر,latin_or_other,hospital,,Kabul,69.0584841,34.5092102,point,Kabul
+way/1094670809,Darman,,latin_or_other,hospital,,Kabul,69.11772873999999,34.5092828,polygon,Kabul
+way/820182567,shfkhnh lqmn Hkhym,شفاخانه لقمان حکیم,latin_or_other,hospital,,Kabul,69.1265721,34.50997325,polygon,Kabul
+node/8502345630,khlynykh nthr nyzy,کلینیک نثار نیازی,latin_or_other,clinic,,Kabul,69.1425378,34.5105982,point,Kabul
+way/938528334,shfkhnh bw `ly syn,شفاخانه ابو علی سینا,latin_or_other,hospital,,Kabul,69.12433373333334,34.512128077777774,polygon,Kabul
+node/8806240554,,,none,pharmacy,,Kabul,69.1254243,34.5149833,point,Kabul
+way/996350117,Ali Abad Hospital,شفاخانه علی آباد,latin_or_other,hospital,,Kabul,69.12982395833332,34.52006540833333,polygon,Kabul
+way/991171093,French Medical Institute for Children,شفاخانه فرانسوی برای اطفال,latin_or_other,hospital,private/for-profit,Kabul,69.13332999473684,34.52036475789473,polygon,Kabul
+node/8612119599,,,none,pharmacy,,Kabul,69.1196734,34.5207734,point,Kabul
+way/1337059818,Ataturk Hospital,شفاخانه آتاترک,latin_or_other,hospital,,Kabul,69.13372045,34.5208508375,polygon,Kabul
+node/7916807385,امان د سترګو روغتون Aman Eye Hospital,,arabic,hospital,,Kabul,69.1183723,34.52456,point,Kabul
+node/12331383434,,,none,pharmacy,,Badghis,63.7751815,35.732888,point,Badghis
+way/1125578875,Akfa Medline,,latin_or_other,hospital,,Balkh,67.42147711818181,37.24532234090909,polygon,Unassigned
+way/1332673310,Balkh district hospital,,latin_or_other,hospital,,Balkh,66.89809746,36.750906040000004,polygon,Balkh
+way/560688405,,,none,clinic,,Parwan,69.32125061999999,34.899313240000005,polygon,Parwan
+node/5628227026,,,none,hospital,,Kabul,69.1619555,34.8519447,point,Kabul
+way/560917509,,,none,hospital,,Kabul,69.25738612222223,34.59827854444445,polygon,Kabul
+node/14302129042,RAHMAT HOSPITAL,,latin_or_other,hospital,private,Kabul,69.2036329,34.5893276,point,Kabul
+way/945026772,shf khnh rHmt,شفا خانه رحمت,latin_or_other,hospital,,Kabul,69.20357536,34.589249640000006,polygon,Kabul
+way/1494767386,,,none,hospital,,Kabul,69.21529990000002,34.58043206999999,polygon,Kabul
+node/5743397022,Shafiq Kamal pharmacy,شفیق کمال درملتون,latin_or_other,pharmacy,,Kabul,69.1844281,34.5791866,point,Kabul
+way/810531040,,,none,hospital,,Kabul,69.17688853333333,34.56837235555556,polygon,Kabul
+node/8664622706,mrkhz zybyy w tdwy dndn mjykh,مرکز زیبایی و تداوی دندان مجیک,latin_or_other,dentist,,Kabul,69.1606865,34.5583098,point,Kabul
+node/13518785934,Ail Baba Pharmacy,,latin_or_other,pharmacy,,Kabul,69.1642198,34.5569211,point,Kabul
+node/7418938185,سیتی طبی لابرتوار,,arabic,hospital,,Kabul,69.1503525,34.5563418,point,Kabul
+node/8664638130,,,none,pharmacy,,Kabul,69.1590456,34.5562487,point,Kabul
+way/732866291,shfkhnh chrG,شفاخانه چراغ,latin_or_other,hospital,,Kabul,69.15981841428572,34.55508255714285,polygon,Kabul
+node/8964526833,,,none,pharmacy,,Kabul,69.2093972,34.5550927,point,Kabul
+node/8964560284,khlynykh m`ljwy w zyshgh mhr,کلینیک معالجوی و زایشگاه مهر,latin_or_other,clinic,,Kabul,69.2093387,34.5550907,point,Kabul
+node/7232221324,,,none,hospital,,Kabul,69.2441795,34.4773725,point,Kabul
+way/134725678,Fatima-Tuh-Zohra Hospital,,latin_or_other,hospital,,Nangarhar,70.4466435111111,34.43745356666667,polygon,Nangarhar
+way/121878839,Sehat-Ama Hospital,,latin_or_other,hospital,,Nangarhar,70.43812417142858,34.43762144285714,polygon,Nangarhar
+node/5356117636,Rokhan University and hospital,,latin_or_other,hospital,,Nangarhar,70.439272,34.4387154,point,Nangarhar
+node/1384203729,,,none,pharmacy,,Nangarhar,70.4698266,34.4448244,point,Nangarhar
+way/124019838,Kama District Hospital,,latin_or_other,hospital,,Nangarhar,70.5549343875,34.44646465,polygon,Nangarhar
+node/12086946058,Бунгоҳи саломатии деҳаи Даршай,,latin_or_other,doctors,,Badakhshan,72.0004744,36.7999368,point,Unassigned
+way/395484873,,,none,clinic,,Badakhshan,70.54304348181817,36.830872818181824,polygon,Badakhshan
+node/3983437236,,,none,clinic,,Badakhshan,70.5430357,36.8309239,point,Badakhshan
+node/3977599449,,,none,doctors,,Badakhshan,70.8538115,36.8437883,point,Badakhshan
+way/394799565,,,none,doctors,,Badakhshan,70.85380215555556,36.84378911111111,polygon,Badakhshan
+node/3838783780,,,none,hospital,,Badakhshan,70.2588058,36.8622597,point,Badakhshan
+node/3838784200,,,none,hospital,,Badakhshan,70.2588105,36.8622614,point,Badakhshan
+node/3838782822,,,none,hospital,,Badakhshan,70.258806,36.8622627,point,Badakhshan
+node/3838785195,,,none,hospital,,Badakhshan,70.2588066,36.8622637,point,Badakhshan
+node/3838780766,,,none,hospital,,Badakhshan,70.2588075,36.8622637,point,Badakhshan
+node/3838783612,,,none,hospital,,Badakhshan,70.2588105,36.862264,point,Badakhshan
+node/3838784452,,,none,hospital,,Badakhshan,70.2588052,36.8622648,point,Badakhshan
+node/3969728631,,,none,doctors,,Badakhshan,72.2314057,36.9193365,point,Badakhshan
+way/393349442,,,none,doctors,,Badakhshan,72.23144814285715,36.91936148571428,polygon,Badakhshan
+way/392592456,,,none,doctors,,Badakhshan,72.1925219,36.921353620000005,polygon,Unassigned
+node/3968146461,,,none,clinic,,Badakhshan,72.3138445,36.9487685,point,Badakhshan
+way/366638759,,,none,clinic,,Badakhshan,72.31382125555555,36.94882362222222,polygon,Badakhshan
+way/1267002199,,,none,clinic,,Badakhshan,72.31383076,36.948830459999996,polygon,Badakhshan
+way/372004166,,,none,doctors,,Badakhshan,72.25175788000001,36.952719019999996,polygon,Unassigned
+way/372004150,,,none,hospital,,Badakhshan,72.25187136666666,36.95282881333333,polygon,Unassigned
+way/497448356,,,none,clinic,,Badakhshan,72.89551228,36.968530599999994,polygon,Badakhshan
+node/13436904993,,,none,clinic,,Badakhshan,72.8955209,36.9685167,point,Badakhshan
+way/366623747,,,none,doctors,,Badakhshan,72.31964432,36.98058212,polygon,Unassigned
+way/392737025,,,none,doctors,,Badakhshan,72.3544867,36.99895918,polygon,Unassigned
+node/12089910097,,,none,pharmacy,,Badakhshan,72.3720068,37.0040157,point,Unassigned
+node/12089907785,Маркази саломатии деҳоти Вранг,,latin_or_other,doctors,,Badakhshan,72.3834791,37.0060455,point,Unassigned
+node/12089907786,Беморхонаи минтақавии деҳаи Вранг,,latin_or_other,hospital,,Badakhshan,72.3873231,37.0060933,point,Unassigned
+node/5926533290,,,none,clinic,,Badakhshan,73.3776552,37.0067577,point,Badakhshan
+way/392761035,,,none,doctors,,Badakhshan,72.49881914,37.007307420000004,polygon,Badakhshan
+way/392765795,,,none,doctors,,Badakhshan,72.52428008,37.009660280000006,polygon,Badakhshan
+node/12082789227,Rural Health Centre Qozideh,,latin_or_other,doctors,,Badakhshan,71.4647785,37.0107168,point,Badakhshan
+way/392778450,,,none,doctors,,Badakhshan,72.58502630000001,37.0211154,polygon,Badakhshan
+way/392893118,,,none,doctors,,Badakhshan,72.62372839999999,37.03367582,polygon,Badakhshan
+way/380361627,,,none,doctors,,Badakhshan,72.62881171818184,37.03372895454545,polygon,Badakhshan
+way/392896102,,,none,doctors,,,72.65004416,37.038143760000004,polygon,Badakhshan
+way/366616565,,,none,doctors,,Badakhshan,72.67467422,37.049370780000004,polygon,Badakhshan
+way/392904553,,,none,doctors,,Badakhshan,72.67400952,37.04934135999999,polygon,Badakhshan
+node/14266897614,Mirajuddin Medical Center,,latin_or_other,pharmacy,,Badakhshan,70.1658853,37.0790969,point,Badakhshan
+way/392542542,,,none,doctors,,Badakhshan,71.44391656,37.09290696,polygon,Badakhshan
+node/12968697702,Optical Clinic کلینیک چشم,,arabic,clinic,,Badakhshan,70.5568488,37.1010818,point,Badakhshan
+node/3985561742,,,none,clinic,,Badakhshan,70.5161191,37.1059773,point,Badakhshan
+way/395718077,,,none,clinic,,Badakhshan,70.51612104,37.10592705999999,polygon,Badakhshan
+node/3985562767,,,none,clinic,,Badakhshan,70.5160825,37.1064491,point,Badakhshan
+way/828078647,Shahidan Clinic,,latin_or_other,hospital,,Bamyan,67.5861121,34.80613384000001,polygon,Bamyan
+way/1446964743,Shahidan Clinic Grounds,,latin_or_other,hospital,,Bamyan,67.58586376,34.80594366,polygon,Bamyan
+node/4628636911,Safed Ab HF,,latin_or_other,hospital,,Ghor,66.3340308,34.6598646,point,Ghor
+way/784917719,Lal District Hospital,,latin_or_other,hospital,,Ghor,66.28281405,34.50175860000001,polygon,Ghor
+node/4628588406,Kerman HF,,latin_or_other,hospital,,Ghor,66.5182695,34.4630446,point,Ghor
+node/4628631282,Garam Ab Health Facility,,latin_or_other,hospital,,Ghor,65.9525382,34.4555866,point,Ghor
+node/8609471417,Sangtakht comperhensive Health Center,مرکز صحی جامع پیشرفته سنگتخت - کلینیک سنگتخت,latin_or_other,clinic,,Daykundi,66.1293095,34.2591088,point,Daykundi
+node/8609467928,Bandar comperhensive Health center,مرکز صحی جامع بندر - کلینیک بندر,latin_or_other,clinic,,Daykundi,65.8170731,34.1948258,point,Daykundi
+node/8609468321,Mirasi primary Health center,مرکز صحی فرعی میراثی - کلینیک میراثی,latin_or_other,clinic,,Daykundi,65.9344826,34.1801556,point,Daykundi
+node/13898178202,Qala Sangi PHC,کلینیک قلعه سنگی,latin_or_other,clinic,,Daykundi,66.0789362,34.1215063,point,Daykundi
+node/5629038749,,,none,clinic,,Ghazni,67.6968749,34.0611555,point,Ghanzi
+way/1341515980,,,none,other,,Bamyan,67.26910372857142,34.86145538571429,polygon,Bamyan
+way/1337690668,Bamyan Hospital,,latin_or_other,hospital,,Bamyan,67.78020891666667,34.834933783333334,polygon,Bamyan
+node/1472171934,Kart-e-Sulh Health Clinic (Shuhada.Org),,latin_or_other,hospital,,Bamyan,67.7876911,34.8323299,point,Bamyan
+way/669475976,Old Bamyan Hospital,,latin_or_other,hospital,,Bamyan,67.834729655,34.829674395,polygon,Bamyan
+way/827886374,Mahdi,شفاخانه بیست بستر مهدی,latin_or_other,hospital,,Bamyan,67.83837578,34.82541788,polygon,Bamyan
+way/828041367,Loqman-i Hakim Clinic,کلینیک لقمان حکیم,latin_or_other,clinic,,Bamyan,67.82540287142857,34.82440405714285,polygon,Bamyan
+way/968572467,d plkhmry rwGtwn,د پلخمري روغتون,latin_or_other,hospital,,Baghlan,68.71612028,35.93811758,polygon,Baghlan
+node/11640458869,,,none,pharmacy,,Baghlan,68.7171167,35.9432681,point,Baghlan
+node/11221694623,shfkhnh nsjy w pwhntwn Hkhym snyy,شفاخانه نساجی و پوهنتون حکیم سنایی,latin_or_other,hospital,,Baghlan,68.7124287,35.9485117,point,Baghlan
+way/1330342222,,,none,hospital,,Baghlan,68.67613286000001,36.022905540000004,polygon,Baghlan
+way/1330342233,Central destrict hospital,,latin_or_other,hospital,,Baghlan,68.75192317999999,36.1836118,polygon,Baghlan
+way/1329679350,,,none,hospital,,Kunduz,68.90864444,36.497557240000006,polygon,Kunduz
+node/2370746337,,,none,hospital,,Kunduz,68.9007718,36.6746879,point,Kunduz
+relation/18234112,Kunduz regional hospital,شفاخانه ولایتي قندوز,latin_or_other,hospital,,Kunduz,68.86345639999999,36.70984085,polygon,Kunduz
+way/1330352234,Kunduz MSF Trauma Centre,,latin_or_other,hospital,,Kunduz,68.861642,36.71781103333333,polygon,Kunduz
+node/5841329185,Rahman baba clinic,شفاخانه رحمان بابا,latin_or_other,clinic,,Kunduz,68.8709435,36.7191649,point,Kunduz
+way/1040095230,Sharana Public Hospital,د ښرنې ملکي روغتون,latin_or_other,hospital,public,Paktika,68.7848983909091,33.16904876666667,polygon,Paktika
+way/1039681818,Mohammad Khill Clinic,,latin_or_other,clinic,public,Paktika,68.73082501333334,33.17643745333333,polygon,Paktika
+way/1339179504,,,none,hospital,,Ghazni,68.42049055,33.55757413333334,polygon,Ghanzi
+node/13719858845,spyn khlynykh,سپین کلینیک,latin_or_other,hospital,,Maidan Wardak,68.6811522,33.9314766,point,Wardak
+way/1190756505,,,none,hospital,,Maidan Wardak,68.68107645555557,33.9315858,polygon,Wardak
+way/530370234,khlnykh mHmdaGh,کلنیک محمدآغه,latin_or_other,hospital,,Logar,69.085507,34.20428274,polygon,Logar
+way/526307259,khlnyK shfyq llh lwdyn,کلنیګ شفیق الله لودین,latin_or_other,hospital,,Logar,69.11194079090909,34.233926854545444,polygon,Logar
+way/526295957,khlnykh sqydsnK,کلنیک سقیدسنګ,latin_or_other,hospital,,Logar,69.14708490000001,34.290018880000005,polygon,Logar
+node/1405324878,University Clinic,,latin_or_other,clinic,,Nangarhar,70.364942,34.4773246,point,Nangarhar
+node/5746313121,,سراپاه,none,clinic,,Kabul,69.398452,34.5660618,point,Kabul
+node/9400453023,Bashir Safi Clinic,بشیر صافی کلینیک,latin_or_other,clinic,,Laghman,70.1952474,34.6304879,point,Laghman
+node/6480240985,Khas Kunar Clinic خاص کنړ کلينيک,,arabic,clinic,,Kunar,70.8959614,34.648123,point,Kunar
+way/560950471,,,none,clinic,,Kabul,69.36566178000001,34.6709205,polygon,Kabul
+node/1512483958,Dara I Nur hospital,,latin_or_other,hospital,,Nangarhar,70.6060578,34.6809618,point,Nangarhar
+way/529561780,sdbddwlty rwGtwn,اسداباددولتی روغتون,latin_or_other,hospital,,Kunar,71.15101283636363,34.87071928181818,polygon,Kunar
+way/529565355,rwGtwn,روغتون,latin_or_other,hospital,,Kunar,71.15206512,34.87700896,polygon,Kunar
+node/9713540817,Emergency Hospital,,latin_or_other,hospital,,Panjsher,69.3707629,35.231241,point,Kapisa
+node/9713541020,Peshghor Basic Health Clinic ARCS,,latin_or_other,clinic,,Panjsher,69.6986992,35.4101593,point,Panjshir
+node/14266900868,,,none,clinic,,Badakhshan,70.6991148,36.026919,point,Badakhshan
+way/395492307,Livestock Clinic,,latin_or_other,doctors,,Badakhshan,71.34507674285715,36.53069755714286,polygon,Badakhshan
+way/395574472,Health Post,,latin_or_other,doctors,,Badakhshan,71.33066854,36.55493902,polygon,Badakhshan
+node/3975513702,Clinic,,latin_or_other,clinic,,Badakhshan,70.9199934,36.5556632,point,Badakhshan
+way/394554720,,,none,clinic,,Badakhshan,70.91999453999999,36.55564697999999,polygon,Badakhshan
+way/395776989,Clinic,,latin_or_other,clinic,,Badakhshan,71.15630722857142,36.63513108571429,polygon,Badakhshan
+node/12086737861,Rural Health Centre Namadgut,,latin_or_other,doctors,,Badakhshan,71.7704469,36.6822628,point,Unassigned
+node/14271097692,,,none,clinic,,Badakhshan,71.5657541,36.703937,point,Badakhshan
+way/1003688220,,,none,clinic,,Badakhshan,71.56575265714284,36.703946809523806,polygon,Badakhshan
+node/12084960458,Хушруз-95,,latin_or_other,pharmacy,,Badakhshan,71.6149514,36.7230545,point,Badakhshan
+node/12084960435,,,none,pharmacy,,Badakhshan,71.6110726,36.7241212,point,Badakhshan
+node/12084960436,Беморхонаи марказии ноҳияи Ишкашим ба номи Бораков Султоналӣ,,latin_or_other,hospital,,Badakhshan,71.6109471,36.7241967,point,Badakhshan
+node/12084960463,,,none,pharmacy,,Badakhshan,71.6163853,36.7242869,point,Badakhshan
+way/493270572,Маркази саломатии ноҳияи Ишкашим ба номи Муминшоев Давлатқадам,,latin_or_other,clinic,,Badakhshan,71.61085527777779,36.724841088888894,polygon,Badakhshan
