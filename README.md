@@ -2,14 +2,14 @@
 
 A Python package that downloads public health data about Afghanistan from three
 sources, cleans it, and combines it into one tidy table. It also reports which
-indicators **have data and which do not**, so the gaps are visible immediately.
+indicators have data and which do not, so the gaps are visible immediately.
 
 Afghanistan has solid data on some things (suicide rates, maternal mortality)
 and almost none on others (mental-health prevalence, spending, service
 coverage). The package makes that easy to see instead of leaving researchers to
 find it out by manually.
 
-**Project type:** Data project, option B1 (substantial data collection from several sources).
+**Project type:** Data project, option B (substantial data collection from several sources).
 
 | Source | Used for | Licence | Shipped in the package? |
 | --- | --- | --- | --- |
@@ -19,6 +19,21 @@ find it out by manually.
 | [geoBoundaries](https://www.geoboundaries.org) ADM1 | province outlines for the spatial join | Public Domain (per its metadata) | No (downloaded when needed) |
 
 ## Install
+From TestPyPI:
+
+    pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple/ afghan-health-data
+
+Or directly from GitHub:
+
+    pip install git+https://github.com/nwan2003/afghan-health-data.git
+
+Or with uv:
+
+    uv pip install --index-url https://test.pypi.org/simple/ --extra-index-url https://pypi.org/simple/ afghan-health-data
+
+## Documentation
+
+https://afghan-health-data.readthedocs.io/en/latest/
 
 ```bash
 pip install afghan-health-data
